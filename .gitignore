@@ -1,0 +1,68 @@
+# Database connection details. Never commit these.
+.env
+
+# How the dataset was produced. Not part of the analysis, so it stays off GitHub.
+# The files still run locally, they are just not published.
+python/00_generate_data.py
+python/01_data_ingestion.py
+python/02_data_profiling.py
+
+# Development tool. Runs the SQL against SQLite to check it, since MySQL was not
+# available while the project was being written.
+python/_sql_check.py
+
+# 11 MB of INSERT statements, generated from data/raw/ as a fallback loader.
+# The CSVs are already in the repo, so committing this too would just be the
+# same data twice.
+sql/02b_raw_layer_inserts.sql
+
+# Written by the profiling script above. The published quality report comes out
+# of SQL instead.
+outputs/schema_summary.csv
+
+# Replaced by two clearer charts. Left on disk, kept out of the repo.
+outputs/analysis_outputs/confounding.png
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Power BI working files
+*.pbix.tmp
+~$*
+python/_mart_check.py
+
+# Duplicate capture. dashboard.png is the one the README uses.
+powerbi/screenshots/dashboard\ 2.png
+python/_audit.py
+
+# ---------------------------------------------------------------------------
+# How the project was built, rather than what it found. Kept on disk, kept off
+# GitHub. A recruiter wants the analysis, not the diary.
+# ---------------------------------------------------------------------------
+CLAUDE.md
+PROJECT_LOG.md
+PROJECT_PLAN.md
+
+# Personal preparation material, not part of the analysis
+docs/cv_description.md
+docs/interview_walkthrough.md
+
+# An attempt at the newer Power BI report format that this Desktop build does
+# not read. Superseded by zomato_retention.pbip.
+powerbi/zomato_dashboard.pbip
+powerbi/zomato_dashboard.Report/
+
+# Power BI local cache and machine specific editor settings
+**/.pbi/
+*.abf
+
