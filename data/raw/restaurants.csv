@@ -1,0 +1,1201 @@
+restaurant_id,restaurant_name,cuisine,city,price_category,rating
+R00001,Burgers House 1,Burgers,Bengaluru,mid,3.9
+R00002,Pizza House 2,Pizza,Mumbai,mid,4.0
+R00003,North Indian House 3,North Indian,Pune,mid,3.9
+R00004,South Indian House 4,South Indian,Delhi NCR,budget,4.5
+R00005,Healthy House 5,Healthy,Kolkata,premium,3.8
+R00006,Biryani House 6,Biryani,Delhi NCR,mid,4.4
+R00007,North Indian House 7,North Indian,Mumbai,budget,3.7
+R00008,South Indian House 8,South Indian,Mumbai,premium,4.1
+R00009,North Indian House 9,North Indian,Pune,premium,4.1
+R00010,North Indian House 10,North Indian,Pune,mid,4.5
+R00011,Burgers House 11,Burgers,Kolkata,premium,4.6
+R00012,North Indian House 12,North Indian,Mumbai,budget,4.0
+R00013,Chinese House 13,Chinese,Mumbai,premium,4.7
+R00014,Biryani House 14,Biryani,Hyderabad,mid,3.2
+R00015,South Indian House 15,South Indian,Mumbai,premium,4.8
+R00016,North Indian House 16,North Indian,Mumbai,mid,4.1
+R00017,Burgers House 17,Burgers,Bengaluru,budget,3.7
+R00018,North Indian House 18,North Indian,Bengaluru,mid,3.9
+R00019,South Indian House 19,South Indian,Delhi NCR,premium,4.5
+R00020,Pizza House 20,Pizza,Delhi NCR,premium,4.6
+R00021,North Indian House 21,North Indian,Bengaluru,mid,4.4
+R00022,South Indian House 22,South Indian,Bengaluru,budget,4.2
+R00023,South Indian House 23,South Indian,Bengaluru,budget,4.9
+R00024,North Indian House 24,North Indian,Delhi NCR,mid,4.5
+R00025,Chinese House 25,Chinese,Delhi NCR,premium,4.0
+R00026,Healthy House 26,Healthy,Bengaluru,budget,4.3
+R00027,Biryani House 27,Biryani,Bengaluru,mid,3.6
+R00028,Desserts House 28,Desserts,Delhi NCR,mid,4.6
+R00029,South Indian House 29,South Indian,Hyderabad,mid,4.7
+R00030,North Indian House 30,North Indian,Delhi NCR,budget,3.6
+R00031,Desserts House 31,Desserts,Bengaluru,mid,4.3
+R00032,Pizza House 32,Pizza,Mumbai,mid,4.0
+R00033,Chinese House 33,Chinese,Delhi NCR,budget,4.5
+R00034,Biryani House 34,Biryani,Mumbai,mid,4.2
+R00035,Healthy House 35,Healthy,Hyderabad,budget,4.4
+R00036,North Indian House 36,North Indian,Mumbai,mid,4.2
+R00037,Chinese House 37,Chinese,Kolkata,budget,3.1
+R00038,South Indian House 38,South Indian,Delhi NCR,mid,4.2
+R00039,Biryani House 39,Biryani,Delhi NCR,budget,3.7
+R00040,Healthy House 40,Healthy,Hyderabad,mid,3.3
+R00041,Desserts House 41,Desserts,Pune,budget,3.4
+R00042,Biryani House 42,Biryani,Delhi NCR,budget,3.1
+R00043,South Indian House 43,South Indian,Hyderabad,budget,3.8
+R00044,South Indian House 44,South Indian,Pune,premium,3.3
+R00045,Chinese House 45,Chinese,Bengaluru,budget,4.4
+R00046,Desserts House 46,Desserts,Kolkata,budget,4.3
+R00047,Chinese House 47,Chinese,Bengaluru,budget,3.5
+R00048,Pizza House 48,Pizza,Delhi NCR,mid,3.9
+R00049,Pizza House 49,Pizza,Delhi NCR,mid,3.7
+R00050,Pizza House 50,Pizza,Mumbai,budget,4.3
+R00051,Chinese House 51,Chinese,Delhi NCR,mid,3.4
+R00052,North Indian House 52,North Indian,Delhi NCR,mid,3.7
+R00053,Biryani House 53,Biryani,Bengaluru,mid,5.0
+R00054,Rolls & Wraps House 54,Rolls & Wraps,Kolkata,premium,4.1
+R00055,South Indian House 55,South Indian,Mumbai,premium,3.5
+R00056,Biryani House 56,Biryani,Bengaluru,budget,4.2
+R00057,North Indian House 57,North Indian,Pune,budget,4.1
+R00058,Burgers House 58,Burgers,Bengaluru,mid,3.8
+R00059,Chinese House 59,Chinese,Hyderabad,budget,3.7
+R00060,Biryani House 60,Biryani,Delhi NCR,budget,3.6
+R00061,South Indian House 61,South Indian,Bengaluru,budget,3.8
+R00062,South Indian House 62,South Indian,Hyderabad,budget,4.2
+R00063,North Indian House 63,North Indian,Kolkata,budget,4.0
+R00064,Desserts House 64,Desserts,Bengaluru,mid,4.0
+R00065,South Indian House 65,South Indian,Bengaluru,budget,3.9
+R00066,Rolls & Wraps House 66,Rolls & Wraps,Mumbai,mid,4.5
+R00067,Pizza House 67,Pizza,Mumbai,budget,3.9
+R00068,Rolls & Wraps House 68,Rolls & Wraps,Delhi NCR,mid,4.5
+R00069,South Indian House 69,South Indian,Delhi NCR,mid,4.2
+R00070,Pizza House 70,Pizza,Bengaluru,mid,3.9
+R00071,Chinese House 71,Chinese,Bengaluru,mid,3.8
+R00072,South Indian House 72,South Indian,Mumbai,mid,3.6
+R00073,Chinese House 73,Chinese,Hyderabad,budget,4.2
+R00074,North Indian House 74,North Indian,Bengaluru,mid,3.8
+R00075,Pizza House 75,Pizza,Bengaluru,budget,3.7
+R00076,Pizza House 76,Pizza,Bengaluru,mid,4.5
+R00077,Burgers House 77,Burgers,Bengaluru,premium,3.8
+R00078,Chinese House 78,Chinese,Mumbai,budget,4.3
+R00079,Healthy House 79,Healthy,Mumbai,premium,4.9
+R00080,North Indian House 80,North Indian,Delhi NCR,mid,3.8
+R00081,Biryani House 81,Biryani,Bengaluru,premium,4.1
+R00082,Chinese House 82,Chinese,Mumbai,mid,3.4
+R00083,North Indian House 83,North Indian,Kolkata,mid,4.5
+R00084,North Indian House 84,North Indian,Delhi NCR,budget,4.1
+R00085,Biryani House 85,Biryani,Bengaluru,budget,4.7
+R00086,South Indian House 86,South Indian,Kolkata,mid,4.6
+R00087,Biryani House 87,Biryani,Delhi NCR,budget,4.1
+R00088,Biryani House 88,Biryani,Pune,budget,3.6
+R00089,North Indian House 89,North Indian,Hyderabad,mid,3.7
+R00090,Healthy House 90,Healthy,Kolkata,budget,4.2
+R00091,Chinese House 91,Chinese,Hyderabad,budget,3.9
+R00092,South Indian House 92,South Indian,Bengaluru,mid,5.0
+R00093,Pizza House 93,Pizza,Mumbai,budget,4.0
+R00094,Burgers House 94,Burgers,Delhi NCR,budget,4.0
+R00095,Biryani House 95,Biryani,Pune,mid,3.2
+R00096,Burgers House 96,Burgers,Bengaluru,budget,4.1
+R00097,South Indian House 97,South Indian,Hyderabad,budget,4.2
+R00098,North Indian House 98,North Indian,Kolkata,budget,3.8
+R00099,North Indian House 99,North Indian,Pune,budget,3.9
+R00100,Biryani House 100,Biryani,Bengaluru,premium,3.9
+R00101,Healthy House 101,Healthy,Bengaluru,premium,3.9
+R00102,Desserts House 102,Desserts,Bengaluru,mid,4.3
+R00103,North Indian House 103,North Indian,Mumbai,mid,4.2
+R00104,South Indian House 104,South Indian,Mumbai,budget,3.8
+R00105,Chinese House 105,Chinese,Mumbai,mid,4.0
+R00106,North Indian House 106,North Indian,Mumbai,budget,3.8
+R00107,Desserts House 107,Desserts,Mumbai,budget,4.1
+R00108,Chinese House 108,Chinese,Bengaluru,mid,4.7
+R00109,Pizza House 109,Pizza,Pune,premium,3.2
+R00110,Burgers House 110,Burgers,Mumbai,premium,3.2
+R00111,Chinese House 111,Chinese,Delhi NCR,budget,3.4
+R00112,Biryani House 112,Biryani,Delhi NCR,budget,4.0
+R00113,North Indian House 113,North Indian,Hyderabad,mid,4.1
+R00114,North Indian House 114,North Indian,Mumbai,premium,3.9
+R00115,Chinese House 115,Chinese,Pune,budget,4.3
+R00116,Desserts House 116,Desserts,Hyderabad,mid,3.6
+R00117,Chinese House 117,Chinese,Delhi NCR,premium,3.6
+R00118,Burgers House 118,Burgers,Mumbai,budget,3.9
+R00119,Healthy House 119,Healthy,Mumbai,premium,3.4
+R00120,Pizza House 120,Pizza,Pune,budget,2.9
+R00121,Chinese House 121,Chinese,Delhi NCR,premium,4.3
+R00122,Chinese House 122,Chinese,Pune,mid,3.9
+R00123,Chinese House 123,Chinese,Mumbai,premium,3.5
+R00124,Healthy House 124,Healthy,Hyderabad,budget,3.7
+R00125,Biryani House 125,Biryani,Delhi NCR,premium,3.9
+R00126,Chinese House 126,Chinese,Delhi NCR,mid,4.0
+R00127,North Indian House 127,North Indian,Pune,premium,3.5
+R00128,Chinese House 128,Chinese,Bengaluru,budget,4.4
+R00129,North Indian House 129,North Indian,Delhi NCR,mid,4.1
+R00130,Rolls & Wraps House 130,Rolls & Wraps,Hyderabad,mid,3.2
+R00131,Burgers House 131,Burgers,Hyderabad,budget,4.5
+R00132,Desserts House 132,Desserts,Delhi NCR,budget,4.2
+R00133,Healthy House 133,Healthy,Hyderabad,budget,3.8
+R00134,Healthy House 134,Healthy,Kolkata,budget,4.0
+R00135,North Indian House 135,North Indian,Hyderabad,mid,4.3
+R00136,North Indian House 136,North Indian,Pune,mid,3.0
+R00137,North Indian House 137,North Indian,Delhi NCR,mid,3.7
+R00138,Pizza House 138,Pizza,Bengaluru,budget,3.9
+R00139,Pizza House 139,Pizza,Delhi NCR,budget,4.0
+R00140,Biryani House 140,Biryani,Mumbai,budget,4.0
+R00141,Healthy House 141,Healthy,Kolkata,mid,3.9
+R00142,South Indian House 142,South Indian,Pune,budget,4.5
+R00143,South Indian House 143,South Indian,Bengaluru,budget,3.8
+R00144,South Indian House 144,South Indian,Kolkata,budget,4.3
+R00145,North Indian House 145,North Indian,Kolkata,budget,4.1
+R00146,South Indian House 146,South Indian,Pune,mid,4.3
+R00147,Chinese House 147,Chinese,Kolkata,budget,3.5
+R00148,North Indian House 148,North Indian,Mumbai,premium,4.6
+R00149,Burgers House 149,Burgers,Mumbai,budget,3.2
+R00150,Desserts House 150,Desserts,Mumbai,mid,3.7
+R00151,Chinese House 151,Chinese,Delhi NCR,budget,3.6
+R00152,North Indian House 152,North Indian,Bengaluru,budget,4.4
+R00153,Chinese House 153,Chinese,Pune,budget,4.0
+R00154,South Indian House 154,South Indian,Pune,mid,4.8
+R00155,Biryani House 155,Biryani,Mumbai,budget,4.5
+R00156,Chinese House 156,Chinese,Kolkata,budget,4.4
+R00157,Rolls & Wraps House 157,Rolls & Wraps,Mumbai,mid,4.3
+R00158,Pizza House 158,Pizza,Delhi NCR,mid,3.8
+R00159,North Indian House 159,North Indian,Bengaluru,mid,4.4
+R00160,North Indian House 160,North Indian,Delhi NCR,mid,3.7
+R00161,North Indian House 161,North Indian,Mumbai,budget,3.6
+R00162,Biryani House 162,Biryani,Delhi NCR,budget,4.1
+R00163,Rolls & Wraps House 163,Rolls & Wraps,Delhi NCR,mid,3.6
+R00164,Biryani House 164,Biryani,Hyderabad,budget,4.2
+R00165,Healthy House 165,Healthy,Delhi NCR,budget,4.6
+R00166,Chinese House 166,Chinese,Mumbai,mid,4.0
+R00167,Biryani House 167,Biryani,Pune,budget,4.5
+R00168,Pizza House 168,Pizza,Bengaluru,mid,3.9
+R00169,North Indian House 169,North Indian,Bengaluru,mid,4.2
+R00170,Pizza House 170,Pizza,Pune,budget,4.0
+R00171,Desserts House 171,Desserts,Mumbai,premium,4.0
+R00172,South Indian House 172,South Indian,Hyderabad,mid,4.0
+R00173,Chinese House 173,Chinese,Hyderabad,budget,4.1
+R00174,Chinese House 174,Chinese,Mumbai,budget,3.8
+R00175,South Indian House 175,South Indian,Hyderabad,mid,3.9
+R00176,Biryani House 176,Biryani,Delhi NCR,mid,4.4
+R00177,Rolls & Wraps House 177,Rolls & Wraps,Delhi NCR,budget,4.1
+R00178,Pizza House 178,Pizza,Delhi NCR,mid,4.3
+R00179,Biryani House 179,Biryani,Pune,budget,3.8
+R00180,Biryani House 180,Biryani,Bengaluru,budget,4.3
+R00181,Biryani House 181,Biryani,Pune,premium,4.2
+R00182,Burgers House 182,Burgers,Kolkata,budget,3.8
+R00183,Pizza House 183,Pizza,Delhi NCR,budget,4.3
+R00184,Chinese House 184,Chinese,Mumbai,mid,3.4
+R00185,Biryani House 185,Biryani,Pune,budget,3.6
+R00186,South Indian House 186,South Indian,Hyderabad,mid,3.7
+R00187,Desserts House 187,Desserts,Bengaluru,mid,4.4
+R00188,Chinese House 188,Chinese,Mumbai,premium,3.4
+R00189,Biryani House 189,Biryani,Hyderabad,budget,3.9
+R00190,Chinese House 190,Chinese,Delhi NCR,mid,4.0
+R00191,Chinese House 191,Chinese,Mumbai,budget,4.1
+R00192,South Indian House 192,South Indian,Pune,mid,4.4
+R00193,Chinese House 193,Chinese,Mumbai,budget,4.2
+R00194,Biryani House 194,Biryani,Kolkata,premium,5.0
+R00195,Biryani House 195,Biryani,Bengaluru,mid,4.9
+R00196,North Indian House 196,North Indian,Bengaluru,mid,4.2
+R00197,Desserts House 197,Desserts,Delhi NCR,budget,4.4
+R00198,Chinese House 198,Chinese,Delhi NCR,mid,3.8
+R00199,Chinese House 199,Chinese,Bengaluru,budget,4.1
+R00200,North Indian House 200,North Indian,Delhi NCR,mid,3.8
+R00201,North Indian House 201,North Indian,Delhi NCR,premium,4.1
+R00202,Chinese House 202,Chinese,Pune,mid,4.1
+R00203,North Indian House 203,North Indian,Kolkata,mid,4.3
+R00204,Biryani House 204,Biryani,Hyderabad,budget,3.7
+R00205,Desserts House 205,Desserts,Delhi NCR,budget,4.2
+R00206,Chinese House 206,Chinese,Mumbai,budget,4.6
+R00207,Biryani House 207,Biryani,Kolkata,premium,4.0
+R00208,South Indian House 208,South Indian,Bengaluru,budget,4.8
+R00209,North Indian House 209,North Indian,Hyderabad,mid,4.0
+R00210,Rolls & Wraps House 210,Rolls & Wraps,Hyderabad,budget,4.1
+R00211,Pizza House 211,Pizza,Hyderabad,mid,4.4
+R00212,Biryani House 212,Biryani,Hyderabad,mid,4.3
+R00213,North Indian House 213,North Indian,Delhi NCR,mid,4.0
+R00214,Burgers House 214,Burgers,Delhi NCR,mid,4.5
+R00215,South Indian House 215,South Indian,Delhi NCR,mid,3.6
+R00216,Chinese House 216,Chinese,Hyderabad,budget,4.3
+R00217,South Indian House 217,South Indian,Hyderabad,budget,3.9
+R00218,Healthy House 218,Healthy,Delhi NCR,budget,3.9
+R00219,Rolls & Wraps House 219,Rolls & Wraps,Pune,mid,4.0
+R00220,North Indian House 220,North Indian,Delhi NCR,budget,4.3
+R00221,Healthy House 221,Healthy,Bengaluru,budget,4.0
+R00222,Pizza House 222,Pizza,Bengaluru,budget,4.1
+R00223,South Indian House 223,South Indian,Delhi NCR,premium,3.6
+R00224,Burgers House 224,Burgers,Kolkata,budget,4.2
+R00225,North Indian House 225,North Indian,Mumbai,budget,4.4
+R00226,Chinese House 226,Chinese,Mumbai,budget,3.7
+R00227,South Indian House 227,South Indian,Delhi NCR,premium,4.2
+R00228,Pizza House 228,Pizza,Mumbai,mid,4.3
+R00229,Chinese House 229,Chinese,Mumbai,premium,3.5
+R00230,Chinese House 230,Chinese,Mumbai,mid,4.2
+R00231,Healthy House 231,Healthy,Hyderabad,mid,4.0
+R00232,Burgers House 232,Burgers,Mumbai,budget,4.1
+R00233,Biryani House 233,Biryani,Delhi NCR,mid,4.1
+R00234,North Indian House 234,North Indian,Delhi NCR,budget,3.5
+R00235,North Indian House 235,North Indian,Kolkata,mid,4.4
+R00236,Desserts House 236,Desserts,Delhi NCR,mid,4.0
+R00237,Chinese House 237,Chinese,Delhi NCR,budget,4.6
+R00238,Chinese House 238,Chinese,Delhi NCR,budget,4.4
+R00239,North Indian House 239,North Indian,Delhi NCR,mid,3.7
+R00240,North Indian House 240,North Indian,Delhi NCR,mid,3.5
+R00241,Biryani House 241,Biryani,Delhi NCR,mid,4.3
+R00242,North Indian House 242,North Indian,Bengaluru,budget,4.1
+R00243,North Indian House 243,North Indian,Kolkata,mid,3.8
+R00244,North Indian House 244,North Indian,Hyderabad,mid,4.6
+R00245,Chinese House 245,Chinese,Mumbai,budget,3.8
+R00246,Chinese House 246,Chinese,Hyderabad,mid,3.5
+R00247,Pizza House 247,Pizza,Bengaluru,mid,4.3
+R00248,Biryani House 248,Biryani,Bengaluru,budget,3.7
+R00249,Biryani House 249,Biryani,Bengaluru,mid,5.0
+R00250,Biryani House 250,Biryani,Bengaluru,budget,4.1
+R00251,Pizza House 251,Pizza,Hyderabad,mid,4.8
+R00252,North Indian House 252,North Indian,Kolkata,mid,3.9
+R00253,Rolls & Wraps House 253,Rolls & Wraps,Delhi NCR,mid,4.8
+R00254,South Indian House 254,South Indian,Bengaluru,premium,3.7
+R00255,Rolls & Wraps House 255,Rolls & Wraps,Delhi NCR,mid,4.1
+R00256,North Indian House 256,North Indian,Mumbai,budget,3.8
+R00257,Pizza House 257,Pizza,Hyderabad,budget,3.9
+R00258,North Indian House 258,North Indian,Bengaluru,budget,4.0
+R00259,North Indian House 259,North Indian,Pune,budget,3.9
+R00260,Biryani House 260,Biryani,Pune,budget,4.3
+R00261,Biryani House 261,Biryani,Mumbai,premium,4.2
+R00262,North Indian House 262,North Indian,Pune,mid,3.6
+R00263,Biryani House 263,Biryani,Mumbai,mid,5.0
+R00264,North Indian House 264,North Indian,Hyderabad,budget,3.6
+R00265,Desserts House 265,Desserts,Mumbai,budget,4.1
+R00266,Burgers House 266,Burgers,Delhi NCR,budget,3.2
+R00267,Desserts House 267,Desserts,Bengaluru,mid,3.9
+R00268,Biryani House 268,Biryani,Mumbai,premium,4.8
+R00269,Rolls & Wraps House 269,Rolls & Wraps,Bengaluru,mid,4.3
+R00270,Rolls & Wraps House 270,Rolls & Wraps,Pune,budget,3.9
+R00271,North Indian House 271,North Indian,Pune,mid,4.1
+R00272,North Indian House 272,North Indian,Bengaluru,mid,3.8
+R00273,Burgers House 273,Burgers,Mumbai,premium,3.6
+R00274,North Indian House 274,North Indian,Delhi NCR,mid,4.7
+R00275,Burgers House 275,Burgers,Bengaluru,budget,3.3
+R00276,North Indian House 276,North Indian,Kolkata,budget,4.1
+R00277,South Indian House 277,South Indian,Bengaluru,premium,4.6
+R00278,Rolls & Wraps House 278,Rolls & Wraps,Delhi NCR,mid,4.1
+R00279,Desserts House 279,Desserts,Bengaluru,mid,4.4
+R00280,Biryani House 280,Biryani,Kolkata,budget,4.3
+R00281,Chinese House 281,Chinese,Hyderabad,premium,4.5
+R00282,Chinese House 282,Chinese,Kolkata,budget,4.3
+R00283,North Indian House 283,North Indian,Delhi NCR,budget,3.5
+R00284,Healthy House 284,Healthy,Delhi NCR,mid,4.4
+R00285,Burgers House 285,Burgers,Delhi NCR,budget,3.8
+R00286,Pizza House 286,Pizza,Delhi NCR,budget,3.5
+R00287,Chinese House 287,Chinese,Kolkata,mid,4.0
+R00288,South Indian House 288,South Indian,Mumbai,premium,4.3
+R00289,North Indian House 289,North Indian,Hyderabad,mid,3.4
+R00290,North Indian House 290,North Indian,Bengaluru,budget,3.1
+R00291,Desserts House 291,Desserts,Kolkata,budget,4.1
+R00292,South Indian House 292,South Indian,Delhi NCR,mid,5.0
+R00293,North Indian House 293,North Indian,Pune,mid,3.6
+R00294,Biryani House 294,Biryani,Bengaluru,mid,4.3
+R00295,Desserts House 295,Desserts,Bengaluru,budget,4.2
+R00296,North Indian House 296,North Indian,Mumbai,mid,4.0
+R00297,Biryani House 297,Biryani,Mumbai,premium,4.8
+R00298,South Indian House 298,South Indian,Delhi NCR,budget,4.3
+R00299,North Indian House 299,North Indian,Mumbai,mid,4.2
+R00300,Burgers House 300,Burgers,Mumbai,budget,4.3
+R00301,Biryani House 301,Biryani,Bengaluru,budget,3.9
+R00302,Biryani House 302,Biryani,Mumbai,budget,3.6
+R00303,Chinese House 303,Chinese,Delhi NCR,premium,3.8
+R00304,North Indian House 304,North Indian,Mumbai,mid,4.3
+R00305,North Indian House 305,North Indian,Delhi NCR,mid,3.7
+R00306,North Indian House 306,North Indian,Bengaluru,mid,3.7
+R00307,Rolls & Wraps House 307,Rolls & Wraps,Pune,mid,3.3
+R00308,Burgers House 308,Burgers,Bengaluru,budget,4.2
+R00309,Chinese House 309,Chinese,Pune,premium,3.8
+R00310,Chinese House 310,Chinese,Delhi NCR,premium,4.6
+R00311,North Indian House 311,North Indian,Mumbai,premium,4.4
+R00312,Biryani House 312,Biryani,Mumbai,mid,4.6
+R00313,South Indian House 313,South Indian,Delhi NCR,premium,4.1
+R00314,Biryani House 314,Biryani,Delhi NCR,premium,3.8
+R00315,South Indian House 315,South Indian,Delhi NCR,budget,2.9
+R00316,North Indian House 316,North Indian,Pune,budget,3.6
+R00317,Chinese House 317,Chinese,Kolkata,budget,3.8
+R00318,North Indian House 318,North Indian,Mumbai,mid,3.9
+R00319,Burgers House 319,Burgers,Pune,budget,4.3
+R00320,Chinese House 320,Chinese,Mumbai,budget,4.3
+R00321,South Indian House 321,South Indian,Mumbai,budget,4.0
+R00322,Biryani House 322,Biryani,Hyderabad,mid,4.1
+R00323,South Indian House 323,South Indian,Mumbai,mid,3.8
+R00324,Rolls & Wraps House 324,Rolls & Wraps,Delhi NCR,mid,4.2
+R00325,Pizza House 325,Pizza,Hyderabad,budget,4.6
+R00326,Biryani House 326,Biryani,Hyderabad,premium,4.4
+R00327,North Indian House 327,North Indian,Pune,premium,3.5
+R00328,Pizza House 328,Pizza,Mumbai,mid,4.0
+R00329,North Indian House 329,North Indian,Hyderabad,budget,4.1
+R00330,Pizza House 330,Pizza,Delhi NCR,mid,3.6
+R00331,Pizza House 331,Pizza,Delhi NCR,premium,3.9
+R00332,Chinese House 332,Chinese,Bengaluru,budget,3.7
+R00333,North Indian House 333,North Indian,Kolkata,budget,4.1
+R00334,Chinese House 334,Chinese,Pune,mid,4.5
+R00335,South Indian House 335,South Indian,Mumbai,mid,4.1
+R00336,Desserts House 336,Desserts,Delhi NCR,mid,4.5
+R00337,Burgers House 337,Burgers,Delhi NCR,budget,3.9
+R00338,Rolls & Wraps House 338,Rolls & Wraps,Pune,budget,4.1
+R00339,Chinese House 339,Chinese,Delhi NCR,budget,4.0
+R00340,Chinese House 340,Chinese,Pune,budget,3.9
+R00341,North Indian House 341,North Indian,Kolkata,budget,4.4
+R00342,Biryani House 342,Biryani,Pune,budget,4.5
+R00343,Biryani House 343,Biryani,Hyderabad,budget,3.8
+R00344,Burgers House 344,Burgers,Bengaluru,budget,4.2
+R00345,Chinese House 345,Chinese,Mumbai,mid,4.0
+R00346,North Indian House 346,North Indian,Delhi NCR,budget,4.7
+R00347,Biryani House 347,Biryani,Delhi NCR,mid,4.3
+R00348,Rolls & Wraps House 348,Rolls & Wraps,Delhi NCR,mid,4.6
+R00349,North Indian House 349,North Indian,Hyderabad,budget,4.4
+R00350,Biryani House 350,Biryani,Mumbai,mid,3.6
+R00351,North Indian House 351,North Indian,Delhi NCR,mid,3.1
+R00352,North Indian House 352,North Indian,Hyderabad,mid,3.9
+R00353,Pizza House 353,Pizza,Delhi NCR,budget,3.1
+R00354,North Indian House 354,North Indian,Bengaluru,mid,3.3
+R00355,Burgers House 355,Burgers,Delhi NCR,premium,3.8
+R00356,North Indian House 356,North Indian,Mumbai,premium,4.7
+R00357,Rolls & Wraps House 357,Rolls & Wraps,Pune,budget,4.1
+R00358,North Indian House 358,North Indian,Mumbai,budget,4.3
+R00359,Desserts House 359,Desserts,Delhi NCR,budget,4.2
+R00360,North Indian House 360,North Indian,Bengaluru,budget,3.6
+R00361,North Indian House 361,North Indian,Kolkata,mid,4.4
+R00362,North Indian House 362,North Indian,Delhi NCR,mid,4.1
+R00363,Healthy House 363,Healthy,Bengaluru,budget,3.6
+R00364,Chinese House 364,Chinese,Delhi NCR,mid,4.1
+R00365,North Indian House 365,North Indian,Delhi NCR,mid,4.2
+R00366,Healthy House 366,Healthy,Bengaluru,mid,4.2
+R00367,Pizza House 367,Pizza,Hyderabad,budget,4.4
+R00368,North Indian House 368,North Indian,Pune,budget,3.9
+R00369,South Indian House 369,South Indian,Hyderabad,premium,4.0
+R00370,North Indian House 370,North Indian,Mumbai,budget,4.1
+R00371,Chinese House 371,Chinese,Bengaluru,budget,3.9
+R00372,Biryani House 372,Biryani,Kolkata,mid,3.8
+R00373,Pizza House 373,Pizza,Delhi NCR,mid,3.9
+R00374,Biryani House 374,Biryani,Kolkata,budget,3.7
+R00375,Biryani House 375,Biryani,Mumbai,mid,4.0
+R00376,North Indian House 376,North Indian,Mumbai,premium,3.8
+R00377,Chinese House 377,Chinese,Mumbai,budget,4.0
+R00378,Desserts House 378,Desserts,Delhi NCR,budget,3.8
+R00379,North Indian House 379,North Indian,Mumbai,mid,4.1
+R00380,South Indian House 380,South Indian,Hyderabad,mid,4.3
+R00381,North Indian House 381,North Indian,Pune,mid,4.6
+R00382,Rolls & Wraps House 382,Rolls & Wraps,Delhi NCR,mid,4.1
+R00383,Chinese House 383,Chinese,Mumbai,mid,4.2
+R00384,Desserts House 384,Desserts,Delhi NCR,mid,4.1
+R00385,North Indian House 385,North Indian,Delhi NCR,budget,3.9
+R00386,North Indian House 386,North Indian,Kolkata,premium,3.7
+R00387,Healthy House 387,Healthy,Bengaluru,mid,5.0
+R00388,Rolls & Wraps House 388,Rolls & Wraps,Mumbai,mid,4.2
+R00389,Chinese House 389,Chinese,Mumbai,premium,4.7
+R00390,North Indian House 390,North Indian,Bengaluru,budget,3.2
+R00391,Burgers House 391,Burgers,Bengaluru,mid,4.2
+R00392,Desserts House 392,Desserts,Kolkata,budget,3.8
+R00393,North Indian House 393,North Indian,Hyderabad,premium,4.0
+R00394,Burgers House 394,Burgers,Delhi NCR,premium,5.0
+R00395,Biryani House 395,Biryani,Delhi NCR,budget,3.8
+R00396,North Indian House 396,North Indian,Pune,budget,4.1
+R00397,North Indian House 397,North Indian,Kolkata,mid,3.3
+R00398,Pizza House 398,Pizza,Delhi NCR,premium,4.5
+R00399,Pizza House 399,Pizza,Delhi NCR,premium,3.4
+R00400,Biryani House 400,Biryani,Delhi NCR,budget,3.9
+R00401,Desserts House 401,Desserts,Mumbai,mid,4.5
+R00402,Pizza House 402,Pizza,Bengaluru,budget,4.2
+R00403,South Indian House 403,South Indian,Pune,premium,4.1
+R00404,Biryani House 404,Biryani,Hyderabad,budget,4.4
+R00405,North Indian House 405,North Indian,Delhi NCR,budget,3.9
+R00406,Burgers House 406,Burgers,Delhi NCR,premium,4.6
+R00407,Rolls & Wraps House 407,Rolls & Wraps,Kolkata,budget,4.2
+R00408,Biryani House 408,Biryani,Delhi NCR,mid,4.0
+R00409,Desserts House 409,Desserts,Mumbai,mid,4.0
+R00410,North Indian House 410,North Indian,Bengaluru,mid,4.2
+R00411,Biryani House 411,Biryani,Mumbai,budget,3.6
+R00412,Pizza House 412,Pizza,Mumbai,mid,3.6
+R00413,North Indian House 413,North Indian,Kolkata,budget,4.4
+R00414,North Indian House 414,North Indian,Bengaluru,budget,3.7
+R00415,Chinese House 415,Chinese,Hyderabad,budget,4.0
+R00416,North Indian House 416,North Indian,Mumbai,premium,3.7
+R00417,Chinese House 417,Chinese,Bengaluru,premium,4.4
+R00418,Desserts House 418,Desserts,Mumbai,budget,4.4
+R00419,Rolls & Wraps House 419,Rolls & Wraps,Hyderabad,premium,4.0
+R00420,Rolls & Wraps House 420,Rolls & Wraps,Delhi NCR,mid,4.1
+R00421,Chinese House 421,Chinese,Mumbai,budget,4.4
+R00422,Chinese House 422,Chinese,Bengaluru,budget,4.1
+R00423,Chinese House 423,Chinese,Bengaluru,budget,3.3
+R00424,Burgers House 424,Burgers,Pune,budget,3.8
+R00425,South Indian House 425,South Indian,Hyderabad,budget,4.4
+R00426,Pizza House 426,Pizza,Mumbai,budget,4.1
+R00427,Biryani House 427,Biryani,Delhi NCR,budget,3.7
+R00428,North Indian House 428,North Indian,Mumbai,mid,4.7
+R00429,Healthy House 429,Healthy,Mumbai,mid,3.7
+R00430,Desserts House 430,Desserts,Mumbai,mid,4.4
+R00431,North Indian House 431,North Indian,Hyderabad,mid,4.1
+R00432,Rolls & Wraps House 432,Rolls & Wraps,Delhi NCR,mid,4.1
+R00433,South Indian House 433,South Indian,Delhi NCR,mid,3.6
+R00434,Chinese House 434,Chinese,Delhi NCR,mid,3.8
+R00435,North Indian House 435,North Indian,Delhi NCR,budget,3.4
+R00436,Chinese House 436,Chinese,Kolkata,budget,4.8
+R00437,Biryani House 437,Biryani,Pune,budget,4.2
+R00438,South Indian House 438,South Indian,Pune,mid,4.3
+R00439,South Indian House 439,South Indian,Hyderabad,mid,4.1
+R00440,North Indian House 440,North Indian,Bengaluru,budget,4.7
+R00441,South Indian House 441,South Indian,Mumbai,mid,4.1
+R00442,Desserts House 442,Desserts,Pune,mid,4.2
+R00443,Pizza House 443,Pizza,Delhi NCR,budget,4.0
+R00444,Pizza House 444,Pizza,Bengaluru,budget,5.0
+R00445,Rolls & Wraps House 445,Rolls & Wraps,Pune,mid,4.2
+R00446,Biryani House 446,Biryani,Hyderabad,budget,4.6
+R00447,South Indian House 447,South Indian,Pune,premium,5.0
+R00448,Biryani House 448,Biryani,Delhi NCR,budget,4.2
+R00449,South Indian House 449,South Indian,Delhi NCR,mid,4.0
+R00450,Rolls & Wraps House 450,Rolls & Wraps,Bengaluru,budget,3.4
+R00451,North Indian House 451,North Indian,Hyderabad,budget,3.9
+R00452,Pizza House 452,Pizza,Kolkata,mid,4.6
+R00453,Biryani House 453,Biryani,Kolkata,premium,4.3
+R00454,Pizza House 454,Pizza,Delhi NCR,mid,4.0
+R00455,Chinese House 455,Chinese,Mumbai,budget,3.8
+R00456,Burgers House 456,Burgers,Delhi NCR,mid,4.3
+R00457,Chinese House 457,Chinese,Mumbai,mid,3.2
+R00458,Pizza House 458,Pizza,Mumbai,premium,3.6
+R00459,Biryani House 459,Biryani,Delhi NCR,premium,4.4
+R00460,Chinese House 460,Chinese,Pune,mid,4.3
+R00461,Rolls & Wraps House 461,Rolls & Wraps,Bengaluru,budget,4.0
+R00462,Biryani House 462,Biryani,Delhi NCR,budget,4.0
+R00463,Healthy House 463,Healthy,Mumbai,mid,3.8
+R00464,Rolls & Wraps House 464,Rolls & Wraps,Hyderabad,mid,4.6
+R00465,South Indian House 465,South Indian,Bengaluru,premium,3.8
+R00466,North Indian House 466,North Indian,Bengaluru,premium,4.0
+R00467,Rolls & Wraps House 467,Rolls & Wraps,Delhi NCR,budget,4.4
+R00468,North Indian House 468,North Indian,Delhi NCR,premium,4.0
+R00469,Biryani House 469,Biryani,Bengaluru,mid,4.2
+R00470,Biryani House 470,Biryani,Delhi NCR,budget,4.2
+R00471,Biryani House 471,Biryani,Mumbai,mid,4.7
+R00472,Biryani House 472,Biryani,Mumbai,budget,3.4
+R00473,Pizza House 473,Pizza,Pune,mid,3.8
+R00474,Biryani House 474,Biryani,Hyderabad,budget,3.9
+R00475,Pizza House 475,Pizza,Hyderabad,premium,3.7
+R00476,South Indian House 476,South Indian,Delhi NCR,budget,4.6
+R00477,Biryani House 477,Biryani,Mumbai,mid,3.4
+R00478,South Indian House 478,South Indian,Mumbai,budget,3.7
+R00479,North Indian House 479,North Indian,Kolkata,premium,3.7
+R00480,Burgers House 480,Burgers,Mumbai,budget,3.9
+R00481,Healthy House 481,Healthy,Bengaluru,mid,4.4
+R00482,South Indian House 482,South Indian,Delhi NCR,budget,4.6
+R00483,Chinese House 483,Chinese,Mumbai,budget,4.4
+R00484,Chinese House 484,Chinese,Mumbai,budget,4.9
+R00485,Desserts House 485,Desserts,Mumbai,budget,4.0
+R00486,Biryani House 486,Biryani,Bengaluru,budget,4.4
+R00487,South Indian House 487,South Indian,Hyderabad,budget,4.3
+R00488,Rolls & Wraps House 488,Rolls & Wraps,Mumbai,mid,4.2
+R00489,North Indian House 489,North Indian,Delhi NCR,premium,4.2
+R00490,North Indian House 490,North Indian,Pune,premium,4.1
+R00491,Desserts House 491,Desserts,Delhi NCR,budget,4.1
+R00492,Pizza House 492,Pizza,Delhi NCR,mid,3.9
+R00493,North Indian House 493,North Indian,Bengaluru,premium,4.8
+R00494,Chinese House 494,Chinese,Delhi NCR,budget,3.9
+R00495,Burgers House 495,Burgers,Hyderabad,budget,4.5
+R00496,North Indian House 496,North Indian,Bengaluru,mid,3.6
+R00497,North Indian House 497,North Indian,Hyderabad,mid,4.3
+R00498,Pizza House 498,Pizza,Delhi NCR,premium,3.0
+R00499,North Indian House 499,North Indian,Bengaluru,budget,3.9
+R00500,Chinese House 500,Chinese,Delhi NCR,mid,4.2
+R00501,North Indian House 501,North Indian,Mumbai,budget,4.2
+R00502,Biryani House 502,Biryani,Mumbai,mid,4.0
+R00503,Biryani House 503,Biryani,Hyderabad,budget,3.9
+R00504,South Indian House 504,South Indian,Mumbai,budget,3.6
+R00505,Chinese House 505,Chinese,Delhi NCR,mid,4.2
+R00506,Rolls & Wraps House 506,Rolls & Wraps,Delhi NCR,mid,4.0
+R00507,Healthy House 507,Healthy,Kolkata,mid,4.4
+R00508,South Indian House 508,South Indian,Mumbai,premium,4.6
+R00509,North Indian House 509,North Indian,Delhi NCR,budget,4.5
+R00510,Biryani House 510,Biryani,Bengaluru,budget,4.4
+R00511,Pizza House 511,Pizza,Mumbai,mid,4.0
+R00512,Chinese House 512,Chinese,Hyderabad,mid,4.1
+R00513,Biryani House 513,Biryani,Bengaluru,mid,5.0
+R00514,Healthy House 514,Healthy,Bengaluru,mid,3.9
+R00515,Pizza House 515,Pizza,Delhi NCR,budget,4.2
+R00516,Chinese House 516,Chinese,Delhi NCR,budget,4.3
+R00517,Healthy House 517,Healthy,Bengaluru,mid,3.5
+R00518,Biryani House 518,Biryani,Mumbai,mid,4.9
+R00519,North Indian House 519,North Indian,Bengaluru,premium,3.7
+R00520,Rolls & Wraps House 520,Rolls & Wraps,Kolkata,mid,4.7
+R00521,South Indian House 521,South Indian,Mumbai,mid,3.8
+R00522,Biryani House 522,Biryani,Hyderabad,mid,4.7
+R00523,Pizza House 523,Pizza,Bengaluru,budget,3.8
+R00524,North Indian House 524,North Indian,Kolkata,budget,4.1
+R00525,Pizza House 525,Pizza,Hyderabad,budget,3.9
+R00526,Burgers House 526,Burgers,Mumbai,budget,3.8
+R00527,Biryani House 527,Biryani,Delhi NCR,budget,4.2
+R00528,Burgers House 528,Burgers,Mumbai,mid,4.1
+R00529,Pizza House 529,Pizza,Mumbai,budget,4.6
+R00530,North Indian House 530,North Indian,Pune,budget,4.0
+R00531,Chinese House 531,Chinese,Delhi NCR,mid,4.3
+R00532,Pizza House 532,Pizza,Delhi NCR,budget,3.8
+R00533,North Indian House 533,North Indian,Bengaluru,premium,4.4
+R00534,North Indian House 534,North Indian,Mumbai,budget,4.5
+R00535,Biryani House 535,Biryani,Delhi NCR,premium,4.0
+R00536,South Indian House 536,South Indian,Bengaluru,budget,4.1
+R00537,Desserts House 537,Desserts,Delhi NCR,budget,3.4
+R00538,Burgers House 538,Burgers,Hyderabad,budget,3.9
+R00539,Chinese House 539,Chinese,Delhi NCR,mid,4.1
+R00540,South Indian House 540,South Indian,Delhi NCR,mid,4.0
+R00541,Rolls & Wraps House 541,Rolls & Wraps,Mumbai,premium,4.1
+R00542,North Indian House 542,North Indian,Hyderabad,premium,4.2
+R00543,North Indian House 543,North Indian,Bengaluru,mid,4.5
+R00544,North Indian House 544,North Indian,Bengaluru,mid,4.2
+R00545,South Indian House 545,South Indian,Kolkata,mid,3.5
+R00546,Burgers House 546,Burgers,Bengaluru,mid,4.8
+R00547,North Indian House 547,North Indian,Bengaluru,budget,4.2
+R00548,North Indian House 548,North Indian,Bengaluru,budget,4.4
+R00549,Rolls & Wraps House 549,Rolls & Wraps,Bengaluru,budget,4.9
+R00550,Chinese House 550,Chinese,Delhi NCR,budget,4.7
+R00551,South Indian House 551,South Indian,Delhi NCR,premium,4.3
+R00552,Chinese House 552,Chinese,Delhi NCR,mid,3.7
+R00553,North Indian House 553,North Indian,Kolkata,budget,3.5
+R00554,Pizza House 554,Pizza,Bengaluru,budget,3.4
+R00555,Pizza House 555,Pizza,Mumbai,mid,4.7
+R00556,South Indian House 556,South Indian,Delhi NCR,mid,4.3
+R00557,North Indian House 557,North Indian,Hyderabad,mid,3.9
+R00558,Rolls & Wraps House 558,Rolls & Wraps,Pune,budget,4.0
+R00559,North Indian House 559,North Indian,Bengaluru,premium,4.1
+R00560,South Indian House 560,South Indian,Mumbai,budget,4.0
+R00561,North Indian House 561,North Indian,Pune,mid,3.7
+R00562,Burgers House 562,Burgers,Kolkata,budget,3.6
+R00563,Pizza House 563,Pizza,Pune,budget,4.3
+R00564,Biryani House 564,Biryani,Hyderabad,mid,3.9
+R00565,Pizza House 565,Pizza,Mumbai,mid,4.1
+R00566,Chinese House 566,Chinese,Mumbai,mid,3.2
+R00567,Biryani House 567,Biryani,Delhi NCR,budget,4.5
+R00568,South Indian House 568,South Indian,Delhi NCR,budget,4.5
+R00569,Healthy House 569,Healthy,Delhi NCR,mid,5.0
+R00570,North Indian House 570,North Indian,Delhi NCR,mid,4.5
+R00571,North Indian House 571,North Indian,Bengaluru,mid,3.8
+R00572,South Indian House 572,South Indian,Mumbai,mid,3.6
+R00573,Desserts House 573,Desserts,Bengaluru,budget,4.0
+R00574,Chinese House 574,Chinese,Kolkata,mid,4.4
+R00575,Chinese House 575,Chinese,Delhi NCR,premium,4.8
+R00576,Chinese House 576,Chinese,Bengaluru,premium,4.2
+R00577,Pizza House 577,Pizza,Bengaluru,mid,4.7
+R00578,North Indian House 578,North Indian,Mumbai,mid,4.0
+R00579,Pizza House 579,Pizza,Pune,budget,4.2
+R00580,Desserts House 580,Desserts,Pune,budget,3.9
+R00581,Biryani House 581,Biryani,Bengaluru,mid,4.2
+R00582,Burgers House 582,Burgers,Bengaluru,premium,4.0
+R00583,Chinese House 583,Chinese,Kolkata,budget,4.5
+R00584,South Indian House 584,South Indian,Delhi NCR,budget,4.3
+R00585,Desserts House 585,Desserts,Delhi NCR,budget,4.3
+R00586,Chinese House 586,Chinese,Bengaluru,premium,4.1
+R00587,Pizza House 587,Pizza,Bengaluru,mid,3.6
+R00588,Chinese House 588,Chinese,Delhi NCR,mid,4.3
+R00589,Healthy House 589,Healthy,Mumbai,mid,4.6
+R00590,Desserts House 590,Desserts,Hyderabad,budget,4.1
+R00591,North Indian House 591,North Indian,Hyderabad,mid,4.4
+R00592,Rolls & Wraps House 592,Rolls & Wraps,Mumbai,budget,3.3
+R00593,Rolls & Wraps House 593,Rolls & Wraps,Delhi NCR,premium,3.5
+R00594,Chinese House 594,Chinese,Pune,premium,4.4
+R00595,Biryani House 595,Biryani,Kolkata,budget,3.5
+R00596,Biryani House 596,Biryani,Pune,budget,3.5
+R00597,North Indian House 597,North Indian,Mumbai,budget,3.7
+R00598,North Indian House 598,North Indian,Mumbai,mid,4.5
+R00599,Biryani House 599,Biryani,Kolkata,mid,3.6
+R00600,Chinese House 600,Chinese,Delhi NCR,premium,4.1
+R00601,Desserts House 601,Desserts,Delhi NCR,budget,3.6
+R00602,Pizza House 602,Pizza,Hyderabad,mid,4.7
+R00603,Biryani House 603,Biryani,Mumbai,budget,4.6
+R00604,North Indian House 604,North Indian,Mumbai,budget,4.0
+R00605,Rolls & Wraps House 605,Rolls & Wraps,Pune,mid,3.6
+R00606,South Indian House 606,South Indian,Delhi NCR,mid,4.2
+R00607,Rolls & Wraps House 607,Rolls & Wraps,Bengaluru,mid,4.0
+R00608,Chinese House 608,Chinese,Delhi NCR,mid,3.7
+R00609,South Indian House 609,South Indian,Bengaluru,mid,3.6
+R00610,Biryani House 610,Biryani,Mumbai,budget,3.8
+R00611,North Indian House 611,North Indian,Mumbai,mid,4.0
+R00612,Biryani House 612,Biryani,Bengaluru,mid,3.2
+R00613,North Indian House 613,North Indian,Bengaluru,mid,3.9
+R00614,South Indian House 614,South Indian,Pune,budget,4.1
+R00615,North Indian House 615,North Indian,Delhi NCR,mid,3.9
+R00616,Biryani House 616,Biryani,Pune,mid,4.6
+R00617,Chinese House 617,Chinese,Pune,budget,4.2
+R00618,Pizza House 618,Pizza,Pune,budget,4.0
+R00619,Chinese House 619,Chinese,Kolkata,budget,4.8
+R00620,Burgers House 620,Burgers,Delhi NCR,budget,4.5
+R00621,Biryani House 621,Biryani,Mumbai,mid,4.2
+R00622,Biryani House 622,Biryani,Delhi NCR,budget,4.1
+R00623,Pizza House 623,Pizza,Pune,mid,4.3
+R00624,South Indian House 624,South Indian,Hyderabad,budget,3.1
+R00625,Rolls & Wraps House 625,Rolls & Wraps,Mumbai,budget,3.6
+R00626,North Indian House 626,North Indian,Mumbai,budget,3.1
+R00627,North Indian House 627,North Indian,Delhi NCR,budget,3.9
+R00628,Burgers House 628,Burgers,Delhi NCR,premium,4.0
+R00629,Pizza House 629,Pizza,Hyderabad,budget,4.8
+R00630,Desserts House 630,Desserts,Mumbai,budget,4.3
+R00631,Rolls & Wraps House 631,Rolls & Wraps,Pune,budget,3.8
+R00632,South Indian House 632,South Indian,Kolkata,premium,4.3
+R00633,Biryani House 633,Biryani,Mumbai,premium,3.7
+R00634,Biryani House 634,Biryani,Delhi NCR,budget,4.2
+R00635,Pizza House 635,Pizza,Delhi NCR,mid,3.8
+R00636,North Indian House 636,North Indian,Delhi NCR,budget,3.6
+R00637,North Indian House 637,North Indian,Hyderabad,mid,3.5
+R00638,Rolls & Wraps House 638,Rolls & Wraps,Pune,budget,3.9
+R00639,Desserts House 639,Desserts,Delhi NCR,budget,3.6
+R00640,South Indian House 640,South Indian,Pune,mid,3.8
+R00641,Biryani House 641,Biryani,Kolkata,mid,4.2
+R00642,North Indian House 642,North Indian,Delhi NCR,budget,4.3
+R00643,Biryani House 643,Biryani,Hyderabad,mid,3.7
+R00644,Rolls & Wraps House 644,Rolls & Wraps,Mumbai,mid,4.1
+R00645,North Indian House 645,North Indian,Delhi NCR,mid,4.5
+R00646,Rolls & Wraps House 646,Rolls & Wraps,Pune,mid,4.4
+R00647,South Indian House 647,South Indian,Hyderabad,budget,4.0
+R00648,Desserts House 648,Desserts,Pune,mid,3.6
+R00649,South Indian House 649,South Indian,Pune,mid,4.2
+R00650,South Indian House 650,South Indian,Delhi NCR,mid,4.8
+R00651,Healthy House 651,Healthy,Delhi NCR,budget,4.0
+R00652,Healthy House 652,Healthy,Delhi NCR,mid,4.7
+R00653,Chinese House 653,Chinese,Mumbai,mid,4.3
+R00654,Rolls & Wraps House 654,Rolls & Wraps,Delhi NCR,budget,3.9
+R00655,Biryani House 655,Biryani,Delhi NCR,premium,4.0
+R00656,Biryani House 656,Biryani,Pune,budget,4.9
+R00657,Burgers House 657,Burgers,Mumbai,mid,3.9
+R00658,North Indian House 658,North Indian,Kolkata,mid,4.2
+R00659,Biryani House 659,Biryani,Bengaluru,budget,2.8
+R00660,Chinese House 660,Chinese,Kolkata,budget,3.4
+R00661,Pizza House 661,Pizza,Hyderabad,mid,4.3
+R00662,Biryani House 662,Biryani,Mumbai,mid,4.1
+R00663,Chinese House 663,Chinese,Bengaluru,budget,4.4
+R00664,Biryani House 664,Biryani,Hyderabad,budget,4.0
+R00665,Chinese House 665,Chinese,Mumbai,mid,4.2
+R00666,Rolls & Wraps House 666,Rolls & Wraps,Bengaluru,mid,4.1
+R00667,Pizza House 667,Pizza,Pune,budget,4.0
+R00668,Pizza House 668,Pizza,Bengaluru,mid,4.6
+R00669,Biryani House 669,Biryani,Pune,budget,4.4
+R00670,South Indian House 670,South Indian,Mumbai,mid,3.4
+R00671,Biryani House 671,Biryani,Delhi NCR,budget,4.1
+R00672,North Indian House 672,North Indian,Mumbai,mid,3.9
+R00673,Desserts House 673,Desserts,Pune,budget,3.7
+R00674,North Indian House 674,North Indian,Delhi NCR,mid,4.3
+R00675,Pizza House 675,Pizza,Pune,mid,3.9
+R00676,South Indian House 676,South Indian,Delhi NCR,mid,4.5
+R00677,North Indian House 677,North Indian,Pune,mid,4.1
+R00678,North Indian House 678,North Indian,Hyderabad,budget,3.7
+R00679,Burgers House 679,Burgers,Kolkata,mid,3.9
+R00680,North Indian House 680,North Indian,Bengaluru,budget,3.6
+R00681,North Indian House 681,North Indian,Kolkata,mid,3.6
+R00682,Chinese House 682,Chinese,Delhi NCR,mid,4.8
+R00683,Pizza House 683,Pizza,Kolkata,budget,3.7
+R00684,Biryani House 684,Biryani,Kolkata,mid,4.2
+R00685,Burgers House 685,Burgers,Kolkata,budget,3.9
+R00686,Chinese House 686,Chinese,Pune,budget,4.3
+R00687,North Indian House 687,North Indian,Delhi NCR,budget,3.5
+R00688,Chinese House 688,Chinese,Delhi NCR,mid,3.7
+R00689,South Indian House 689,South Indian,Mumbai,budget,3.9
+R00690,North Indian House 690,North Indian,Kolkata,budget,4.0
+R00691,Rolls & Wraps House 691,Rolls & Wraps,Mumbai,mid,3.6
+R00692,North Indian House 692,North Indian,Delhi NCR,mid,4.6
+R00693,South Indian House 693,South Indian,Kolkata,mid,3.7
+R00694,Desserts House 694,Desserts,Delhi NCR,budget,4.4
+R00695,Chinese House 695,Chinese,Delhi NCR,budget,4.0
+R00696,Pizza House 696,Pizza,Bengaluru,budget,4.0
+R00697,Desserts House 697,Desserts,Delhi NCR,mid,3.2
+R00698,North Indian House 698,North Indian,Delhi NCR,mid,4.2
+R00699,Pizza House 699,Pizza,Bengaluru,mid,3.8
+R00700,North Indian House 700,North Indian,Delhi NCR,budget,3.9
+R00701,South Indian House 701,South Indian,Bengaluru,premium,3.8
+R00702,Biryani House 702,Biryani,Delhi NCR,mid,4.0
+R00703,Biryani House 703,Biryani,Delhi NCR,mid,3.7
+R00704,North Indian House 704,North Indian,Delhi NCR,mid,4.1
+R00705,Pizza House 705,Pizza,Delhi NCR,budget,4.1
+R00706,Biryani House 706,Biryani,Hyderabad,mid,3.6
+R00707,North Indian House 707,North Indian,Bengaluru,budget,4.8
+R00708,Burgers House 708,Burgers,Delhi NCR,mid,3.3
+R00709,Biryani House 709,Biryani,Mumbai,mid,4.4
+R00710,Biryani House 710,Biryani,Pune,budget,4.0
+R00711,South Indian House 711,South Indian,Delhi NCR,mid,4.8
+R00712,Burgers House 712,Burgers,Delhi NCR,budget,4.2
+R00713,South Indian House 713,South Indian,Delhi NCR,budget,3.9
+R00714,Healthy House 714,Healthy,Pune,mid,3.5
+R00715,Rolls & Wraps House 715,Rolls & Wraps,Pune,budget,4.3
+R00716,North Indian House 716,North Indian,Pune,premium,4.0
+R00717,Healthy House 717,Healthy,Mumbai,budget,4.7
+R00718,Pizza House 718,Pizza,Delhi NCR,mid,4.0
+R00719,Pizza House 719,Pizza,Delhi NCR,mid,4.0
+R00720,Desserts House 720,Desserts,Mumbai,mid,4.6
+R00721,North Indian House 721,North Indian,Delhi NCR,mid,5.0
+R00722,Burgers House 722,Burgers,Delhi NCR,premium,3.8
+R00723,Pizza House 723,Pizza,Delhi NCR,mid,3.9
+R00724,Pizza House 724,Pizza,Delhi NCR,premium,4.6
+R00725,Chinese House 725,Chinese,Hyderabad,mid,4.2
+R00726,Burgers House 726,Burgers,Hyderabad,budget,3.8
+R00727,Healthy House 727,Healthy,Hyderabad,mid,3.9
+R00728,North Indian House 728,North Indian,Pune,mid,3.9
+R00729,North Indian House 729,North Indian,Bengaluru,mid,4.1
+R00730,Biryani House 730,Biryani,Delhi NCR,budget,4.4
+R00731,Biryani House 731,Biryani,Hyderabad,budget,3.5
+R00732,Chinese House 732,Chinese,Mumbai,mid,3.9
+R00733,Pizza House 733,Pizza,Delhi NCR,budget,4.4
+R00734,South Indian House 734,South Indian,Bengaluru,mid,4.1
+R00735,Rolls & Wraps House 735,Rolls & Wraps,Mumbai,budget,4.4
+R00736,Chinese House 736,Chinese,Bengaluru,premium,4.4
+R00737,Rolls & Wraps House 737,Rolls & Wraps,Hyderabad,mid,4.2
+R00738,Healthy House 738,Healthy,Mumbai,mid,4.2
+R00739,Rolls & Wraps House 739,Rolls & Wraps,Bengaluru,budget,4.3
+R00740,South Indian House 740,South Indian,Pune,premium,4.7
+R00741,Biryani House 741,Biryani,Bengaluru,budget,4.4
+R00742,North Indian House 742,North Indian,Mumbai,mid,4.0
+R00743,Pizza House 743,Pizza,Mumbai,budget,4.4
+R00744,Desserts House 744,Desserts,Hyderabad,mid,4.5
+R00745,Chinese House 745,Chinese,Delhi NCR,budget,3.5
+R00746,Chinese House 746,Chinese,Kolkata,mid,4.1
+R00747,Pizza House 747,Pizza,Delhi NCR,mid,4.2
+R00748,Biryani House 748,Biryani,Hyderabad,budget,3.9
+R00749,Biryani House 749,Biryani,Bengaluru,mid,4.2
+R00750,Desserts House 750,Desserts,Delhi NCR,budget,3.8
+R00751,North Indian House 751,North Indian,Pune,premium,4.6
+R00752,Pizza House 752,Pizza,Bengaluru,mid,3.7
+R00753,Burgers House 753,Burgers,Hyderabad,premium,4.4
+R00754,Burgers House 754,Burgers,Mumbai,premium,3.7
+R00755,North Indian House 755,North Indian,Mumbai,budget,4.6
+R00756,Desserts House 756,Desserts,Bengaluru,budget,4.0
+R00757,Biryani House 757,Biryani,Delhi NCR,budget,4.2
+R00758,North Indian House 758,North Indian,Delhi NCR,mid,4.2
+R00759,Pizza House 759,Pizza,Bengaluru,mid,4.0
+R00760,Chinese House 760,Chinese,Mumbai,budget,4.1
+R00761,Rolls & Wraps House 761,Rolls & Wraps,Hyderabad,mid,4.3
+R00762,North Indian House 762,North Indian,Bengaluru,mid,4.8
+R00763,Healthy House 763,Healthy,Mumbai,mid,4.1
+R00764,North Indian House 764,North Indian,Mumbai,budget,3.8
+R00765,Pizza House 765,Pizza,Kolkata,budget,3.7
+R00766,Healthy House 766,Healthy,Bengaluru,budget,3.7
+R00767,Rolls & Wraps House 767,Rolls & Wraps,Delhi NCR,budget,3.5
+R00768,Chinese House 768,Chinese,Delhi NCR,budget,4.4
+R00769,South Indian House 769,South Indian,Hyderabad,budget,3.9
+R00770,South Indian House 770,South Indian,Bengaluru,mid,3.8
+R00771,Biryani House 771,Biryani,Delhi NCR,budget,4.5
+R00772,Biryani House 772,Biryani,Pune,mid,4.1
+R00773,Biryani House 773,Biryani,Pune,premium,4.0
+R00774,Chinese House 774,Chinese,Bengaluru,budget,3.5
+R00775,Chinese House 775,Chinese,Delhi NCR,budget,4.0
+R00776,Chinese House 776,Chinese,Hyderabad,budget,3.6
+R00777,North Indian House 777,North Indian,Hyderabad,premium,4.0
+R00778,Biryani House 778,Biryani,Delhi NCR,mid,4.3
+R00779,Biryani House 779,Biryani,Mumbai,mid,4.2
+R00780,Desserts House 780,Desserts,Mumbai,mid,4.3
+R00781,Desserts House 781,Desserts,Hyderabad,mid,4.2
+R00782,Rolls & Wraps House 782,Rolls & Wraps,Bengaluru,premium,4.6
+R00783,Biryani House 783,Biryani,Bengaluru,budget,4.3
+R00784,South Indian House 784,South Indian,Delhi NCR,premium,3.6
+R00785,Chinese House 785,Chinese,Hyderabad,budget,4.0
+R00786,Chinese House 786,Chinese,Delhi NCR,budget,4.0
+R00787,Biryani House 787,Biryani,Bengaluru,premium,4.8
+R00788,Pizza House 788,Pizza,Bengaluru,budget,3.3
+R00789,North Indian House 789,North Indian,Bengaluru,budget,4.6
+R00790,Biryani House 790,Biryani,Bengaluru,mid,4.4
+R00791,Biryani House 791,Biryani,Bengaluru,budget,3.8
+R00792,Pizza House 792,Pizza,Mumbai,premium,3.9
+R00793,Biryani House 793,Biryani,Mumbai,premium,3.7
+R00794,Biryani House 794,Biryani,Hyderabad,budget,4.1
+R00795,Pizza House 795,Pizza,Delhi NCR,mid,4.3
+R00796,North Indian House 796,North Indian,Mumbai,mid,4.2
+R00797,Rolls & Wraps House 797,Rolls & Wraps,Mumbai,mid,4.7
+R00798,Burgers House 798,Burgers,Delhi NCR,budget,4.3
+R00799,Pizza House 799,Pizza,Hyderabad,mid,4.2
+R00800,Desserts House 800,Desserts,Hyderabad,budget,3.7
+R00801,South Indian House 801,South Indian,Delhi NCR,premium,4.5
+R00802,Pizza House 802,Pizza,Delhi NCR,budget,4.0
+R00803,North Indian House 803,North Indian,Mumbai,budget,3.8
+R00804,Chinese House 804,Chinese,Delhi NCR,budget,4.0
+R00805,Rolls & Wraps House 805,Rolls & Wraps,Pune,mid,4.5
+R00806,Desserts House 806,Desserts,Pune,mid,3.8
+R00807,Chinese House 807,Chinese,Kolkata,mid,4.3
+R00808,Chinese House 808,Chinese,Delhi NCR,mid,4.2
+R00809,North Indian House 809,North Indian,Delhi NCR,budget,3.7
+R00810,North Indian House 810,North Indian,Delhi NCR,budget,3.6
+R00811,Biryani House 811,Biryani,Delhi NCR,mid,3.8
+R00812,Chinese House 812,Chinese,Bengaluru,mid,4.3
+R00813,South Indian House 813,South Indian,Hyderabad,budget,4.1
+R00814,Chinese House 814,Chinese,Delhi NCR,mid,4.1
+R00815,Rolls & Wraps House 815,Rolls & Wraps,Bengaluru,budget,4.6
+R00816,Burgers House 816,Burgers,Mumbai,budget,4.2
+R00817,Healthy House 817,Healthy,Bengaluru,mid,3.5
+R00818,Chinese House 818,Chinese,Mumbai,mid,3.6
+R00819,North Indian House 819,North Indian,Delhi NCR,budget,3.6
+R00820,North Indian House 820,North Indian,Delhi NCR,budget,4.3
+R00821,Rolls & Wraps House 821,Rolls & Wraps,Kolkata,budget,4.3
+R00822,Biryani House 822,Biryani,Hyderabad,mid,4.2
+R00823,Biryani House 823,Biryani,Delhi NCR,budget,3.7
+R00824,North Indian House 824,North Indian,Bengaluru,budget,4.3
+R00825,North Indian House 825,North Indian,Pune,premium,3.8
+R00826,Rolls & Wraps House 826,Rolls & Wraps,Hyderabad,budget,4.5
+R00827,North Indian House 827,North Indian,Delhi NCR,mid,3.9
+R00828,Biryani House 828,Biryani,Mumbai,mid,3.8
+R00829,North Indian House 829,North Indian,Mumbai,mid,4.6
+R00830,South Indian House 830,South Indian,Pune,budget,3.8
+R00831,South Indian House 831,South Indian,Hyderabad,budget,4.1
+R00832,Chinese House 832,Chinese,Bengaluru,mid,2.9
+R00833,Chinese House 833,Chinese,Mumbai,mid,4.0
+R00834,North Indian House 834,North Indian,Kolkata,mid,4.2
+R00835,South Indian House 835,South Indian,Pune,mid,4.5
+R00836,Biryani House 836,Biryani,Delhi NCR,budget,4.0
+R00837,Healthy House 837,Healthy,Delhi NCR,premium,4.0
+R00838,Chinese House 838,Chinese,Bengaluru,premium,3.8
+R00839,Desserts House 839,Desserts,Mumbai,mid,3.7
+R00840,Pizza House 840,Pizza,Bengaluru,budget,4.3
+R00841,Pizza House 841,Pizza,Mumbai,mid,3.5
+R00842,Biryani House 842,Biryani,Pune,budget,3.8
+R00843,Burgers House 843,Burgers,Hyderabad,mid,4.0
+R00844,North Indian House 844,North Indian,Pune,budget,4.2
+R00845,Burgers House 845,Burgers,Mumbai,budget,4.2
+R00846,Pizza House 846,Pizza,Mumbai,premium,4.2
+R00847,Rolls & Wraps House 847,Rolls & Wraps,Pune,premium,4.5
+R00848,Biryani House 848,Biryani,Bengaluru,mid,4.5
+R00849,Rolls & Wraps House 849,Rolls & Wraps,Bengaluru,mid,4.5
+R00850,Desserts House 850,Desserts,Bengaluru,mid,4.3
+R00851,Biryani House 851,Biryani,Pune,premium,4.1
+R00852,Burgers House 852,Burgers,Mumbai,mid,4.5
+R00853,Biryani House 853,Biryani,Hyderabad,budget,3.7
+R00854,Rolls & Wraps House 854,Rolls & Wraps,Bengaluru,mid,4.6
+R00855,Burgers House 855,Burgers,Delhi NCR,mid,4.2
+R00856,Chinese House 856,Chinese,Delhi NCR,premium,3.3
+R00857,Pizza House 857,Pizza,Delhi NCR,budget,4.6
+R00858,Pizza House 858,Pizza,Bengaluru,premium,4.0
+R00859,Burgers House 859,Burgers,Bengaluru,mid,4.5
+R00860,South Indian House 860,South Indian,Bengaluru,budget,5.0
+R00861,South Indian House 861,South Indian,Pune,mid,4.6
+R00862,North Indian House 862,North Indian,Delhi NCR,budget,4.3
+R00863,Desserts House 863,Desserts,Delhi NCR,budget,3.9
+R00864,North Indian House 864,North Indian,Hyderabad,mid,3.7
+R00865,Biryani House 865,Biryani,Delhi NCR,mid,4.8
+R00866,North Indian House 866,North Indian,Mumbai,mid,3.8
+R00867,South Indian House 867,South Indian,Hyderabad,budget,4.5
+R00868,Pizza House 868,Pizza,Mumbai,mid,3.8
+R00869,North Indian House 869,North Indian,Hyderabad,mid,5.0
+R00870,Biryani House 870,Biryani,Delhi NCR,budget,4.1
+R00871,Chinese House 871,Chinese,Delhi NCR,budget,4.0
+R00872,North Indian House 872,North Indian,Hyderabad,budget,4.5
+R00873,Biryani House 873,Biryani,Bengaluru,premium,3.7
+R00874,Healthy House 874,Healthy,Bengaluru,budget,5.0
+R00875,North Indian House 875,North Indian,Delhi NCR,mid,4.0
+R00876,Biryani House 876,Biryani,Mumbai,mid,4.0
+R00877,Biryani House 877,Biryani,Hyderabad,budget,4.2
+R00878,Chinese House 878,Chinese,Delhi NCR,budget,4.7
+R00879,Healthy House 879,Healthy,Bengaluru,budget,4.0
+R00880,Chinese House 880,Chinese,Bengaluru,mid,4.4
+R00881,North Indian House 881,North Indian,Delhi NCR,mid,3.8
+R00882,Pizza House 882,Pizza,Mumbai,mid,3.8
+R00883,Biryani House 883,Biryani,Bengaluru,mid,4.0
+R00884,South Indian House 884,South Indian,Delhi NCR,mid,3.3
+R00885,Burgers House 885,Burgers,Bengaluru,budget,3.5
+R00886,Desserts House 886,Desserts,Hyderabad,mid,4.1
+R00887,South Indian House 887,South Indian,Kolkata,premium,4.0
+R00888,Healthy House 888,Healthy,Hyderabad,budget,4.6
+R00889,North Indian House 889,North Indian,Hyderabad,budget,3.9
+R00890,North Indian House 890,North Indian,Mumbai,mid,4.6
+R00891,North Indian House 891,North Indian,Hyderabad,budget,3.6
+R00892,North Indian House 892,North Indian,Bengaluru,mid,4.0
+R00893,Biryani House 893,Biryani,Mumbai,mid,4.6
+R00894,Chinese House 894,Chinese,Delhi NCR,mid,3.9
+R00895,Desserts House 895,Desserts,Mumbai,mid,3.9
+R00896,Rolls & Wraps House 896,Rolls & Wraps,Kolkata,premium,4.0
+R00897,Biryani House 897,Biryani,Delhi NCR,premium,4.1
+R00898,North Indian House 898,North Indian,Bengaluru,mid,4.6
+R00899,South Indian House 899,South Indian,Hyderabad,budget,4.0
+R00900,Biryani House 900,Biryani,Pune,budget,3.9
+R00901,Pizza House 901,Pizza,Mumbai,mid,4.2
+R00902,North Indian House 902,North Indian,Delhi NCR,mid,4.1
+R00903,Biryani House 903,Biryani,Hyderabad,budget,4.0
+R00904,Biryani House 904,Biryani,Hyderabad,premium,3.9
+R00905,Rolls & Wraps House 905,Rolls & Wraps,Mumbai,mid,4.6
+R00906,South Indian House 906,South Indian,Hyderabad,budget,3.6
+R00907,Pizza House 907,Pizza,Bengaluru,premium,4.0
+R00908,Chinese House 908,Chinese,Mumbai,budget,3.3
+R00909,Burgers House 909,Burgers,Mumbai,budget,3.9
+R00910,Biryani House 910,Biryani,Pune,budget,4.5
+R00911,North Indian House 911,North Indian,Delhi NCR,budget,3.2
+R00912,Pizza House 912,Pizza,Kolkata,mid,4.4
+R00913,North Indian House 913,North Indian,Bengaluru,budget,3.5
+R00914,North Indian House 914,North Indian,Delhi NCR,mid,4.1
+R00915,Burgers House 915,Burgers,Bengaluru,premium,4.3
+R00916,Burgers House 916,Burgers,Bengaluru,budget,4.8
+R00917,South Indian House 917,South Indian,Delhi NCR,budget,4.2
+R00918,Rolls & Wraps House 918,Rolls & Wraps,Mumbai,budget,4.3
+R00919,Chinese House 919,Chinese,Hyderabad,mid,4.2
+R00920,North Indian House 920,North Indian,Delhi NCR,premium,4.3
+R00921,Rolls & Wraps House 921,Rolls & Wraps,Kolkata,budget,3.5
+R00922,South Indian House 922,South Indian,Hyderabad,mid,3.5
+R00923,Desserts House 923,Desserts,Hyderabad,mid,3.9
+R00924,Desserts House 924,Desserts,Delhi NCR,premium,3.5
+R00925,North Indian House 925,North Indian,Mumbai,budget,3.9
+R00926,North Indian House 926,North Indian,Hyderabad,budget,4.7
+R00927,Chinese House 927,Chinese,Mumbai,mid,4.2
+R00928,North Indian House 928,North Indian,Delhi NCR,mid,4.4
+R00929,Chinese House 929,Chinese,Hyderabad,budget,3.9
+R00930,Chinese House 930,Chinese,Delhi NCR,mid,3.6
+R00931,Pizza House 931,Pizza,Mumbai,budget,4.2
+R00932,Biryani House 932,Biryani,Delhi NCR,mid,3.8
+R00933,South Indian House 933,South Indian,Mumbai,mid,4.8
+R00934,Pizza House 934,Pizza,Delhi NCR,mid,3.8
+R00935,Biryani House 935,Biryani,Bengaluru,premium,4.7
+R00936,Burgers House 936,Burgers,Kolkata,mid,4.6
+R00937,Biryani House 937,Biryani,Delhi NCR,mid,4.3
+R00938,South Indian House 938,South Indian,Hyderabad,mid,4.1
+R00939,North Indian House 939,North Indian,Bengaluru,budget,4.0
+R00940,Burgers House 940,Burgers,Pune,budget,4.0
+R00941,South Indian House 941,South Indian,Mumbai,budget,4.5
+R00942,North Indian House 942,North Indian,Bengaluru,mid,4.1
+R00943,Burgers House 943,Burgers,Delhi NCR,budget,4.0
+R00944,Biryani House 944,Biryani,Mumbai,budget,4.1
+R00945,Healthy House 945,Healthy,Mumbai,budget,4.0
+R00946,Burgers House 946,Burgers,Bengaluru,mid,3.7
+R00947,South Indian House 947,South Indian,Mumbai,mid,4.1
+R00948,Burgers House 948,Burgers,Delhi NCR,premium,4.3
+R00949,South Indian House 949,South Indian,Pune,budget,4.4
+R00950,Rolls & Wraps House 950,Rolls & Wraps,Hyderabad,mid,4.3
+R00951,South Indian House 951,South Indian,Delhi NCR,mid,3.8
+R00952,North Indian House 952,North Indian,Hyderabad,mid,4.4
+R00953,South Indian House 953,South Indian,Delhi NCR,mid,4.7
+R00954,Pizza House 954,Pizza,Mumbai,mid,3.4
+R00955,Burgers House 955,Burgers,Pune,premium,4.5
+R00956,Chinese House 956,Chinese,Mumbai,premium,3.8
+R00957,Burgers House 957,Burgers,Delhi NCR,premium,3.7
+R00958,Biryani House 958,Biryani,Bengaluru,budget,4.6
+R00959,South Indian House 959,South Indian,Mumbai,budget,3.6
+R00960,North Indian House 960,North Indian,Bengaluru,budget,3.5
+R00961,North Indian House 961,North Indian,Delhi NCR,budget,4.2
+R00962,Biryani House 962,Biryani,Hyderabad,mid,4.0
+R00963,North Indian House 963,North Indian,Kolkata,mid,4.3
+R00964,North Indian House 964,North Indian,Mumbai,mid,4.1
+R00965,Chinese House 965,Chinese,Mumbai,budget,3.7
+R00966,Pizza House 966,Pizza,Delhi NCR,mid,3.5
+R00967,Chinese House 967,Chinese,Pune,budget,3.4
+R00968,North Indian House 968,North Indian,Bengaluru,budget,3.9
+R00969,Biryani House 969,Biryani,Delhi NCR,budget,3.8
+R00970,Pizza House 970,Pizza,Pune,premium,3.9
+R00971,Desserts House 971,Desserts,Mumbai,budget,4.6
+R00972,Burgers House 972,Burgers,Delhi NCR,mid,4.5
+R00973,North Indian House 973,North Indian,Hyderabad,mid,3.5
+R00974,Rolls & Wraps House 974,Rolls & Wraps,Hyderabad,mid,3.7
+R00975,North Indian House 975,North Indian,Delhi NCR,mid,4.0
+R00976,Chinese House 976,Chinese,Mumbai,budget,3.8
+R00977,Healthy House 977,Healthy,Kolkata,premium,3.9
+R00978,Healthy House 978,Healthy,Delhi NCR,premium,3.6
+R00979,North Indian House 979,North Indian,Mumbai,premium,4.8
+R00980,Chinese House 980,Chinese,Kolkata,mid,3.9
+R00981,North Indian House 981,North Indian,Delhi NCR,mid,4.3
+R00982,Pizza House 982,Pizza,Kolkata,premium,3.3
+R00983,Pizza House 983,Pizza,Kolkata,budget,3.7
+R00984,Chinese House 984,Chinese,Pune,budget,3.7
+R00985,Biryani House 985,Biryani,Mumbai,budget,4.0
+R00986,Biryani House 986,Biryani,Pune,budget,3.8
+R00987,Chinese House 987,Chinese,Delhi NCR,mid,3.8
+R00988,Pizza House 988,Pizza,Pune,budget,4.9
+R00989,South Indian House 989,South Indian,Delhi NCR,budget,4.0
+R00990,Healthy House 990,Healthy,Delhi NCR,mid,3.8
+R00991,Chinese House 991,Chinese,Bengaluru,budget,3.8
+R00992,Chinese House 992,Chinese,Bengaluru,mid,4.0
+R00993,Chinese House 993,Chinese,Delhi NCR,mid,3.9
+R00994,Pizza House 994,Pizza,Delhi NCR,mid,4.0
+R00995,North Indian House 995,North Indian,Bengaluru,premium,3.1
+R00996,Burgers House 996,Burgers,Delhi NCR,mid,3.9
+R00997,Chinese House 997,Chinese,Mumbai,mid,4.1
+R00998,Pizza House 998,Pizza,Pune,mid,3.8
+R00999,North Indian House 999,North Indian,Bengaluru,mid,4.0
+R01000,Pizza House 1000,Pizza,Pune,mid,3.6
+R01001,Burgers House 1001,Burgers,Hyderabad,mid,4.4
+R01002,North Indian House 1002,North Indian,Delhi NCR,mid,3.4
+R01003,Pizza House 1003,Pizza,Delhi NCR,mid,5.0
+R01004,North Indian House 1004,North Indian,Delhi NCR,budget,4.1
+R01005,North Indian House 1005,North Indian,Kolkata,mid,4.0
+R01006,Pizza House 1006,Pizza,Delhi NCR,mid,3.7
+R01007,Biryani House 1007,Biryani,Kolkata,premium,3.9
+R01008,North Indian House 1008,North Indian,Hyderabad,budget,4.4
+R01009,North Indian House 1009,North Indian,Mumbai,budget,4.2
+R01010,North Indian House 1010,North Indian,Bengaluru,mid,4.3
+R01011,North Indian House 1011,North Indian,Bengaluru,mid,4.9
+R01012,North Indian House 1012,North Indian,Mumbai,budget,4.0
+R01013,South Indian House 1013,South Indian,Delhi NCR,mid,3.4
+R01014,Burgers House 1014,Burgers,Bengaluru,budget,3.9
+R01015,Biryani House 1015,Biryani,Bengaluru,budget,3.0
+R01016,North Indian House 1016,North Indian,Pune,budget,4.7
+R01017,North Indian House 1017,North Indian,Hyderabad,budget,4.0
+R01018,South Indian House 1018,South Indian,Mumbai,budget,4.0
+R01019,South Indian House 1019,South Indian,Kolkata,mid,4.0
+R01020,North Indian House 1020,North Indian,Hyderabad,budget,3.7
+R01021,Chinese House 1021,Chinese,Kolkata,mid,4.0
+R01022,South Indian House 1022,South Indian,Hyderabad,budget,4.0
+R01023,Pizza House 1023,Pizza,Bengaluru,mid,4.4
+R01024,South Indian House 1024,South Indian,Hyderabad,mid,4.1
+R01025,Rolls & Wraps House 1025,Rolls & Wraps,Mumbai,budget,4.4
+R01026,North Indian House 1026,North Indian,Delhi NCR,budget,3.8
+R01027,South Indian House 1027,South Indian,Bengaluru,mid,4.5
+R01028,Biryani House 1028,Biryani,Kolkata,premium,4.3
+R01029,Pizza House 1029,Pizza,Hyderabad,mid,3.6
+R01030,Chinese House 1030,Chinese,Mumbai,budget,4.0
+R01031,Pizza House 1031,Pizza,Bengaluru,mid,4.7
+R01032,North Indian House 1032,North Indian,Delhi NCR,mid,3.4
+R01033,Rolls & Wraps House 1033,Rolls & Wraps,Delhi NCR,premium,3.8
+R01034,South Indian House 1034,South Indian,Mumbai,mid,4.5
+R01035,Chinese House 1035,Chinese,Delhi NCR,mid,4.1
+R01036,Rolls & Wraps House 1036,Rolls & Wraps,Mumbai,premium,4.1
+R01037,Chinese House 1037,Chinese,Mumbai,premium,3.7
+R01038,South Indian House 1038,South Indian,Kolkata,budget,4.5
+R01039,North Indian House 1039,North Indian,Bengaluru,budget,4.9
+R01040,Biryani House 1040,Biryani,Bengaluru,mid,4.8
+R01041,Biryani House 1041,Biryani,Delhi NCR,premium,3.6
+R01042,South Indian House 1042,South Indian,Pune,mid,3.3
+R01043,South Indian House 1043,South Indian,Hyderabad,premium,3.9
+R01044,North Indian House 1044,North Indian,Hyderabad,budget,4.2
+R01045,Burgers House 1045,Burgers,Hyderabad,budget,4.2
+R01046,Biryani House 1046,Biryani,Bengaluru,mid,4.1
+R01047,North Indian House 1047,North Indian,Kolkata,budget,4.1
+R01048,Pizza House 1048,Pizza,Bengaluru,budget,4.3
+R01049,Burgers House 1049,Burgers,Mumbai,budget,4.8
+R01050,North Indian House 1050,North Indian,Hyderabad,budget,4.1
+R01051,Biryani House 1051,Biryani,Mumbai,budget,4.1
+R01052,North Indian House 1052,North Indian,Bengaluru,budget,4.1
+R01053,Pizza House 1053,Pizza,Hyderabad,budget,4.2
+R01054,Chinese House 1054,Chinese,Delhi NCR,budget,3.7
+R01055,Chinese House 1055,Chinese,Pune,mid,4.1
+R01056,North Indian House 1056,North Indian,Delhi NCR,mid,4.5
+R01057,Healthy House 1057,Healthy,Bengaluru,budget,3.4
+R01058,Pizza House 1058,Pizza,Pune,mid,3.7
+R01059,Biryani House 1059,Biryani,Bengaluru,mid,4.2
+R01060,South Indian House 1060,South Indian,Hyderabad,budget,3.9
+R01061,Rolls & Wraps House 1061,Rolls & Wraps,Delhi NCR,mid,4.3
+R01062,South Indian House 1062,South Indian,Mumbai,mid,4.2
+R01063,Biryani House 1063,Biryani,Hyderabad,budget,4.3
+R01064,Rolls & Wraps House 1064,Rolls & Wraps,Delhi NCR,premium,3.4
+R01065,Healthy House 1065,Healthy,Hyderabad,mid,4.4
+R01066,North Indian House 1066,North Indian,Bengaluru,budget,4.1
+R01067,North Indian House 1067,North Indian,Pune,mid,3.3
+R01068,Burgers House 1068,Burgers,Pune,budget,3.8
+R01069,Desserts House 1069,Desserts,Hyderabad,mid,4.4
+R01070,North Indian House 1070,North Indian,Mumbai,mid,3.5
+R01071,Chinese House 1071,Chinese,Pune,budget,4.1
+R01072,Burgers House 1072,Burgers,Delhi NCR,budget,3.5
+R01073,Desserts House 1073,Desserts,Delhi NCR,mid,4.3
+R01074,Biryani House 1074,Biryani,Mumbai,budget,3.3
+R01075,Pizza House 1075,Pizza,Mumbai,premium,4.1
+R01076,Pizza House 1076,Pizza,Kolkata,mid,4.2
+R01077,Healthy House 1077,Healthy,Hyderabad,mid,3.8
+R01078,Chinese House 1078,Chinese,Delhi NCR,mid,3.6
+R01079,Pizza House 1079,Pizza,Bengaluru,mid,4.8
+R01080,Burgers House 1080,Burgers,Pune,budget,4.2
+R01081,Burgers House 1081,Burgers,Delhi NCR,budget,4.2
+R01082,Biryani House 1082,Biryani,Delhi NCR,mid,4.4
+R01083,Chinese House 1083,Chinese,Delhi NCR,premium,4.3
+R01084,Biryani House 1084,Biryani,Pune,budget,3.7
+R01085,North Indian House 1085,North Indian,Delhi NCR,budget,3.7
+R01086,Chinese House 1086,Chinese,Pune,mid,3.4
+R01087,Healthy House 1087,Healthy,Delhi NCR,budget,3.3
+R01088,Desserts House 1088,Desserts,Mumbai,budget,4.9
+R01089,North Indian House 1089,North Indian,Mumbai,mid,4.0
+R01090,North Indian House 1090,North Indian,Bengaluru,mid,3.2
+R01091,Desserts House 1091,Desserts,Hyderabad,mid,4.0
+R01092,Chinese House 1092,Chinese,Bengaluru,budget,3.4
+R01093,South Indian House 1093,South Indian,Bengaluru,mid,3.2
+R01094,Rolls & Wraps House 1094,Rolls & Wraps,Bengaluru,budget,4.4
+R01095,South Indian House 1095,South Indian,Mumbai,budget,4.1
+R01096,Rolls & Wraps House 1096,Rolls & Wraps,Mumbai,budget,3.9
+R01097,Desserts House 1097,Desserts,Delhi NCR,mid,3.9
+R01098,South Indian House 1098,South Indian,Bengaluru,mid,4.0
+R01099,Rolls & Wraps House 1099,Rolls & Wraps,Hyderabad,mid,4.4
+R01100,Burgers House 1100,Burgers,Mumbai,budget,3.7
+R01101,Biryani House 1101,Biryani,Delhi NCR,mid,4.5
+R01102,South Indian House 1102,South Indian,Bengaluru,premium,4.5
+R01103,Chinese House 1103,Chinese,Bengaluru,premium,4.5
+R01104,South Indian House 1104,South Indian,Bengaluru,budget,4.1
+R01105,Burgers House 1105,Burgers,Hyderabad,budget,4.4
+R01106,Desserts House 1106,Desserts,Kolkata,premium,3.8
+R01107,South Indian House 1107,South Indian,Delhi NCR,budget,4.1
+R01108,Biryani House 1108,Biryani,Kolkata,mid,4.3
+R01109,South Indian House 1109,South Indian,Kolkata,mid,4.1
+R01110,Rolls & Wraps House 1110,Rolls & Wraps,Mumbai,budget,3.8
+R01111,North Indian House 1111,North Indian,Mumbai,mid,4.1
+R01112,South Indian House 1112,South Indian,Pune,budget,4.2
+R01113,Healthy House 1113,Healthy,Mumbai,budget,4.0
+R01114,Biryani House 1114,Biryani,Bengaluru,premium,4.1
+R01115,Chinese House 1115,Chinese,Bengaluru,mid,3.7
+R01116,Chinese House 1116,Chinese,Mumbai,premium,3.6
+R01117,South Indian House 1117,South Indian,Kolkata,budget,3.9
+R01118,Biryani House 1118,Biryani,Mumbai,budget,4.5
+R01119,North Indian House 1119,North Indian,Delhi NCR,premium,4.5
+R01120,Biryani House 1120,Biryani,Bengaluru,budget,3.9
+R01121,Chinese House 1121,Chinese,Delhi NCR,mid,3.7
+R01122,Biryani House 1122,Biryani,Bengaluru,budget,3.9
+R01123,North Indian House 1123,North Indian,Delhi NCR,mid,4.8
+R01124,Burgers House 1124,Burgers,Delhi NCR,budget,3.9
+R01125,Biryani House 1125,Biryani,Delhi NCR,budget,3.3
+R01126,South Indian House 1126,South Indian,Delhi NCR,mid,4.2
+R01127,Burgers House 1127,Burgers,Kolkata,budget,4.0
+R01128,North Indian House 1128,North Indian,Delhi NCR,mid,4.3
+R01129,Burgers House 1129,Burgers,Bengaluru,budget,3.8
+R01130,Burgers House 1130,Burgers,Delhi NCR,budget,3.5
+R01131,Biryani House 1131,Biryani,Bengaluru,budget,3.0
+R01132,North Indian House 1132,North Indian,Bengaluru,mid,5.0
+R01133,Desserts House 1133,Desserts,Mumbai,mid,3.6
+R01134,Biryani House 1134,Biryani,Delhi NCR,mid,3.6
+R01135,North Indian House 1135,North Indian,Kolkata,budget,4.6
+R01136,North Indian House 1136,North Indian,Mumbai,mid,3.9
+R01137,Chinese House 1137,Chinese,Bengaluru,budget,4.3
+R01138,Rolls & Wraps House 1138,Rolls & Wraps,Hyderabad,budget,4.1
+R01139,Biryani House 1139,Biryani,Hyderabad,budget,4.1
+R01140,South Indian House 1140,South Indian,Hyderabad,budget,3.7
+R01141,North Indian House 1141,North Indian,Pune,mid,4.4
+R01142,South Indian House 1142,South Indian,Delhi NCR,budget,3.9
+R01143,North Indian House 1143,North Indian,Hyderabad,budget,4.3
+R01144,Rolls & Wraps House 1144,Rolls & Wraps,Hyderabad,mid,3.5
+R01145,Rolls & Wraps House 1145,Rolls & Wraps,Hyderabad,mid,3.9
+R01146,South Indian House 1146,South Indian,Bengaluru,mid,4.3
+R01147,North Indian House 1147,North Indian,Bengaluru,budget,4.2
+R01148,North Indian House 1148,North Indian,Hyderabad,mid,4.2
+R01149,North Indian House 1149,North Indian,Mumbai,mid,4.1
+R01150,Healthy House 1150,Healthy,Delhi NCR,budget,3.9
+R01151,Burgers House 1151,Burgers,Mumbai,budget,4.7
+R01152,North Indian House 1152,North Indian,Hyderabad,premium,4.3
+R01153,Desserts House 1153,Desserts,Delhi NCR,mid,3.6
+R01154,North Indian House 1154,North Indian,Bengaluru,mid,4.2
+R01155,Chinese House 1155,Chinese,Delhi NCR,premium,4.6
+R01156,Burgers House 1156,Burgers,Pune,mid,4.1
+R01157,Chinese House 1157,Chinese,Kolkata,premium,4.1
+R01158,Chinese House 1158,Chinese,Hyderabad,mid,4.7
+R01159,Biryani House 1159,Biryani,Pune,mid,4.4
+R01160,Chinese House 1160,Chinese,Mumbai,mid,3.6
+R01161,Rolls & Wraps House 1161,Rolls & Wraps,Delhi NCR,mid,3.0
+R01162,Burgers House 1162,Burgers,Mumbai,budget,3.5
+R01163,Healthy House 1163,Healthy,Delhi NCR,mid,4.6
+R01164,Rolls & Wraps House 1164,Rolls & Wraps,Bengaluru,premium,3.4
+R01165,Biryani House 1165,Biryani,Bengaluru,mid,3.4
+R01166,North Indian House 1166,North Indian,Mumbai,mid,4.1
+R01167,Pizza House 1167,Pizza,Kolkata,budget,4.1
+R01168,Healthy House 1168,Healthy,Mumbai,mid,3.5
+R01169,Chinese House 1169,Chinese,Hyderabad,mid,3.7
+R01170,Rolls & Wraps House 1170,Rolls & Wraps,Hyderabad,budget,4.4
+R01171,Desserts House 1171,Desserts,Hyderabad,budget,4.3
+R01172,Biryani House 1172,Biryani,Mumbai,premium,3.9
+R01173,South Indian House 1173,South Indian,Hyderabad,mid,4.1
+R01174,Pizza House 1174,Pizza,Delhi NCR,premium,4.4
+R01175,Healthy House 1175,Healthy,Pune,mid,3.7
+R01176,North Indian House 1176,North Indian,Kolkata,budget,4.3
+R01177,Biryani House 1177,Biryani,Pune,budget,4.0
+R01178,Chinese House 1178,Chinese,Mumbai,budget,4.2
+R01179,North Indian House 1179,North Indian,Pune,mid,4.3
+R01180,North Indian House 1180,North Indian,Bengaluru,budget,3.8
+R01181,North Indian House 1181,North Indian,Delhi NCR,budget,3.1
+R01182,Biryani House 1182,Biryani,Bengaluru,budget,4.3
+R01183,Chinese House 1183,Chinese,Bengaluru,budget,4.6
+R01184,North Indian House 1184,North Indian,Pune,budget,3.7
+R01185,Biryani House 1185,Biryani,Delhi NCR,budget,3.9
+R01186,North Indian House 1186,North Indian,Mumbai,budget,4.6
+R01187,South Indian House 1187,South Indian,Mumbai,budget,4.7
+R01188,Pizza House 1188,Pizza,Pune,budget,4.3
+R01189,Biryani House 1189,Biryani,Hyderabad,mid,4.1
+R01190,Biryani House 1190,Biryani,Bengaluru,mid,4.3
+R01191,Chinese House 1191,Chinese,Hyderabad,mid,4.4
+R01192,North Indian House 1192,North Indian,Mumbai,budget,4.4
+R01193,Biryani House 1193,Biryani,Delhi NCR,budget,3.6
+R01194,Chinese House 1194,Chinese,Delhi NCR,budget,4.0
+R01195,North Indian House 1195,North Indian,Delhi NCR,budget,4.1
+R01196,Rolls & Wraps House 1196,Rolls & Wraps,Hyderabad,mid,3.7
+R01197,Burgers House 1197,Burgers,Delhi NCR,budget,3.8
+R01198,Chinese House 1198,Chinese,Mumbai,mid,4.0
+R01199,Burgers House 1199,Burgers,Mumbai,budget,4.0
+R01200,North Indian House 1200,North Indian,Pune,mid,3.7
