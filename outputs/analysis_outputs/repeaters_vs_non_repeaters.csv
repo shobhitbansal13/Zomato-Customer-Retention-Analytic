@@ -1,0 +1,7 @@
+variable,repeaters,non_repeaters,difference,std_difference
+first_order_rating,4.254,3.793,0.461,0.505
+first_order_minutes_late,5.876,8.995,-3.119,-0.288
+first_order_complaint,0.018,0.056,-0.039,-0.206
+first_order_discount_pct,0.136,0.162,-0.026,-0.16
+first_order_value,467.953,427.412,40.541,0.141
+days_observed,211.873,208.188,3.685,0.033
