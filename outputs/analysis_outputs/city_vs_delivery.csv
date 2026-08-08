@@ -1,0 +1,7 @@
+city,customers,avg_minutes_late,repeat_rate_all,repeat_rate_on_time,rank_all,rank_on_time
+Hyderabad,4230,4.7,30.4,33.6,1,3
+Bengaluru,6461,12.8,29.8,37.4,2,1
+Mumbai,7143,9.6,28.8,34.7,3,2
+Delhi NCR,8526,6.3,28.5,32.9,4,4
+Pune,3531,5.5,28.5,32.9,4,4
+Kolkata,2593,7.2,25.8,29.3,6,6

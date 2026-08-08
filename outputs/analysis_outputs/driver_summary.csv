@@ -1,0 +1,9 @@
+driver,column,groups,smallest_group,lowest_rate,highest_rate,gap_points
+rating,rating_band,5,819,6.1,36.9,30.8
+delivery,late_band,7,171,7.6,33.6,26.0
+channel,acquisition_channel,5,3882,21.4,36.1,14.8
+order value,value_decile,10,3170,24.0,33.9,9.9
+discount,discount_band,5,3917,23.3,32.2,8.9
+cuisine,first_order_cuisine,9,1430,25.9,32.4,6.6
+price band,first_order_price_band,3,4554,26.7,32.1,5.4
+city,city,6,2593,25.8,30.4,4.6
