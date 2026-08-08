@@ -1,0 +1,2 @@
+metric,customers_with_first_order,excluded_insufficient_window,eligible_customers,repeat_customers,repeat_rate,ci_low,ci_high
+30_day_repeat_rate,35026,2542,32484,9376,0.2886,0.2837,0.2936
