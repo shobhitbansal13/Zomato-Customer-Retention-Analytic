@@ -1,0 +1,8 @@
+basis,uplift_points,customers_addressed,extra_repeat_customers,incremental_gov,extra_customers_per_10k_acquired,gov_per_10k_acquired,repeat_rate_after,section,share_of_lateness_fixed,5.0 pt uplift,9.8 pt uplift,15.0 pt uplift,11.7 pt uplift
+raw gap between groups,11.7,3222.0,378.0,137217.0,116.5,42241.0,30.03,scenario,,,,,
+model adjusted effect,9.8,3222.0,315.0,114563.0,97.2,35267.0,29.84,scenario,,,,,
+,,,,,,,,sensitivity,10%,17712.0,34716.0,53137.0,41581.0
+,,,,,,,,sensitivity,20%,35424.0,69432.0,106274.0,83162.0
+,,,,,,,,sensitivity,33%,58450.0,114563.0,175352.0,137217.0
+,,,,,,,,sensitivity,50%,88561.0,173581.0,265685.0,207905.0
+,,,,,,,,sensitivity,75%,132842.0,260371.0,398527.0,311858.0

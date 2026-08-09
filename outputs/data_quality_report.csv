@@ -1,0 +1,20 @@
+table,check,rows_affected,pct_of_table,what_it_means,treatment
+orders,payment_method written a different way,2206,3.787,"Written as 'CARD', 'Card', 'Cash', 'Cash on Delivery', 'UPI', 'Wallet', 'upi', 'wallet'.",Map to one label each.
+customers,city spelled in a non-standard way,1634,4.077,"Six cities are written 16 different ways, including ' Bengaluru ', ' Mumbai', 'BENGALURU'.","Trim the spaces, fix the casing, map Bangalore to Bengaluru. Without this, grouping by city splits one city into four."
+orders,order_value is missing,1280,2.197,We do not know what the customer spent.,"Keep the order, leave the value null. It still counts as an order for the repeat rate. Excluded from any average spend."
+orders,order_status in the wrong case,902,1.548,DELIVERED and delivered are the same thing but do not group together.,"Lowercase it. This one matters more than it looks, because the whole KPI depends on matching the word delivered."
+orders,order has no delivery record,265,0.455,We cannot tell how long this delivery took.,"Keep the order. Delivery time is null and gets its own group, so the missing ones stay visible instead of quietly disappearing."
+orders,order_id appears more than once,200,0.343,The same order was sent twice in the extract.,Keep one row per order_id in staging.
+customers,customer_id appears more than once,80,0.2,The same customer is in the file twice.,Keep one row per customer_id in staging.
+orders,discount is bigger than the order,73,0.125,The customer would have been paid to eat.,Set the discount to null. Flag the order so it can be excluded from the discount analysis.
+orders,order dated before the customer signed up,62,0.106,Someone ordered before they had an account.,"Drop the order. It cannot be a first order, and leaving it in would give the customer a first order date that never happened."
+orders,duplicate order_id with a different status each time,57,0.098,Two copies of one order disagree on whether it was delivered.,"Keep the row with the later status. Cancelled beats delivered, since a cancellation is an update to an earlier record."
+orders,restaurant_id is not in the restaurants table,55,0.094,The order points at a restaurant we have no record of.,"Keep the order, since the customer still ordered. Cuisine and price band come through as null and get their own group in the analysis."
+orders,order_value is zero or negative,45,0.077,An order cannot cost nothing or less than nothing.,Set to null and treat like a missing value.
+delivery,"delivery took no time at all, or over five hours",35,0.061,Nobody delivers in zero minutes or after 16 hours.,"Set to null. The order stays, the delivery time does not."
+customer_experience,rating is outside 1 to 5,18,0.107,"The app only allows 1 to 5, so these are broken records.",Drop the rating. The order stays and counts as unrated.
+orders,discount or delivery fee is negative,0,0.0,Negative money in a field that should never be negative.,Set to null.
+delivery,delivery record with no matching order,0,0.0,A delivery for an order that is not in the orders file.,Drop it.
+orders,customer_id is not in the customers table,0,0.0,An order with nobody attached to it.,Drop it. A retention study needs a customer.
+delivery,promised time is zero or negative,0,0.0,A promise of no time at all.,Set to null.
+customer_experience,rating with no matching order,0,0.0,A rating for an order that is not in the orders file.,Drop it.
