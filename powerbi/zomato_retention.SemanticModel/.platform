@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "zomato_retention"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "5bc25620-56a0-4d21-b0d2-4e0b6cb185aa"
+  }
+}

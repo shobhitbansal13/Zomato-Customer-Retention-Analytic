@@ -1,0 +1,112 @@
+{
+  "config": "{\"version\":\"5.68\",\"themeCollection\":{\"baseTheme\":{\"name\":\"CY24SU10\",\"version\":{\"visual\":\"2.11.0\",\"report\":\"3.4.0\",\"page\":\"2.3.1\"}},\"customTheme\":{\"name\":\"Retention_dark_glass18694144568540738.json\",\"version\":{\"visual\":\"2.11.0\",\"report\":\"3.4.0\",\"page\":\"2.3.1\"},\"type\":1}},\"activeSectionIndex\":0,\"defaultDrillFilterOtherVisuals\":true,\"linguisticSchemaSyncVersion\":2,\"settings\":{\"useStylableVisualContainerHeader\":true,\"useNewFilterPaneExperience\":true,\"useEnhancedTooltips\":false},\"objects\":{\"outspacePane\":[{\"properties\":{\"expanded\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}",
+  "layoutOptimization": 0,
+  "resourcePackages": [
+    {
+      "resourcePackage": {
+        "disabled": false,
+        "items": [
+          {
+            "name": "Retention_dark_glass18694144568540738.json",
+            "path": "Retention_dark_glass18694144568540738.json",
+            "type": 201
+          },
+          {
+            "name": "dashboard_background5001829009111407.png",
+            "path": "dashboard_background5001829009111407.png",
+            "type": 100
+          }
+        ],
+        "name": "RegisteredResources",
+        "type": 1
+      }
+    }
+  ],
+  "sections": [
+    {
+      "name": "ReportSectionMain",
+      "displayName": "Customer retention",
+      "filters": "[]",
+      "ordinal": 0,
+      "visualContainers": [
+        {
+          "config": "{\"name\": \"28d61f7b1f07d88c18f1\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 40, \"y\": 302, \"z\": 0, \"width\": 220, \"height\": 82, \"tabOrder\": 0}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Data\": [{\"queryRef\": \"mart.30 Day Repeat Rate\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"m\", \"Entity\": \"mart\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"30 Day Repeat Rate\"}, \"Name\": \"mart.30 Day Repeat Rate\", \"NativeReferenceName\": \"30 Day Repeat Rate\"}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]",
+          "height": 82.0,
+          "width": 220.0,
+          "x": 40.0,
+          "y": 302.0,
+          "z": 0.0
+        },
+        {
+          "config": "{\"name\": \"b637b17af08aced8850c\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 40, \"y\": 448, \"z\": 1, \"width\": 220, \"height\": 82, \"tabOrder\": 1}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Data\": [{\"queryRef\": \"mart.Eligible Customers\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"m\", \"Entity\": \"mart\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Eligible Customers\"}, \"Name\": \"mart.Eligible Customers\", \"NativeReferenceName\": \"Eligible Customers\"}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]",
+          "height": 82.0,
+          "width": 220.0,
+          "x": 40.0,
+          "y": 448.0,
+          "z": 1.0
+        },
+        {
+          "config": "{\"name\": \"61620957a1443c946a14\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 40, \"y\": 594, \"z\": 2, \"width\": 220, \"height\": 82, \"tabOrder\": 2}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Data\": [{\"queryRef\": \"mart.Late First Orders %\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"m\", \"Entity\": \"mart\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Late First Orders %\"}, \"Name\": \"mart.Late First Orders %\", \"NativeReferenceName\": \"Late First Orders %\"}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]",
+          "height": 82.0,
+          "width": 220.0,
+          "x": 40.0,
+          "y": 594.0,
+          "z": 2.0
+        },
+        {
+          "config": "{\"name\": \"f7ab469d1dc79166fc87\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 40, \"y\": 740, \"z\": 3, \"width\": 220, \"height\": 82, \"tabOrder\": 3}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Data\": [{\"queryRef\": \"mart.Extra Repeat Customers\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"m\", \"Entity\": \"mart\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"Extra Repeat Customers\"}, \"Name\": \"mart.Extra Repeat Customers\", \"NativeReferenceName\": \"Extra Repeat Customers\"}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]",
+          "height": 82.0,
+          "width": 220.0,
+          "x": 40.0,
+          "y": 740.0,
+          "z": 3.0
+        },
+        {
+          "config": "{\"name\": \"48bed0b3abd1a01fd7eb\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 354, \"y\": 122, \"z\": 4, \"width\": 566, \"height\": 288, \"tabOrder\": 4}}], \"singleVisual\": {\"visualType\": \"lineChart\", \"projections\": {\"Category\": [{\"queryRef\": \"mart.cohort_month\"}], \"Y\": [{\"queryRef\": \"mart.30 Day Repeat Rate\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"m\", \"Entity\": \"mart\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"cohort_month\"}, \"Name\": \"mart.cohort_month\", \"NativeReferenceName\": \"cohort_month\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"30 Day Repeat Rate\"}, \"Name\": \"mart.30 Day Repeat Rate\", \"NativeReferenceName\": \"30 Day Repeat Rate\"}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]",
+          "height": 288.0,
+          "width": 566.0,
+          "x": 354.0,
+          "y": 122.0,
+          "z": 4.0
+        },
+        {
+          "config": "{\"name\": \"4ed5d2eaed1a1fadcc41\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 988, \"y\": 122, \"z\": 5, \"width\": 550, \"height\": 288, \"tabOrder\": 5}}], \"singleVisual\": {\"visualType\": \"barChart\", \"projections\": {\"Category\": [{\"queryRef\": \"mart.city\"}], \"Y\": [{\"queryRef\": \"mart.30 Day Repeat Rate\"}, {\"queryRef\": \"mart.On Time Repeat Rate\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"m\", \"Entity\": \"mart\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"city\"}, \"Name\": \"mart.city\", \"NativeReferenceName\": \"city\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"30 Day Repeat Rate\"}, \"Name\": \"mart.30 Day Repeat Rate\", \"NativeReferenceName\": \"30 Day Repeat Rate\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"On Time Repeat Rate\"}, \"Name\": \"mart.On Time Repeat Rate\", \"NativeReferenceName\": \"On Time Repeat Rate\"}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]",
+          "height": 288.0,
+          "width": 550.0,
+          "x": 988.0,
+          "y": 122.0,
+          "z": 5.0
+        },
+        {
+          "config": "{\"name\": \"7108537956afa2a526f9\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 354, \"y\": 520, \"z\": 6, \"width\": 566, \"height\": 288, \"tabOrder\": 6}}], \"singleVisual\": {\"visualType\": \"columnChart\", \"projections\": {\"Category\": [{\"queryRef\": \"mart.first_order_late_band\"}], \"Y\": [{\"queryRef\": \"mart.30 Day Repeat Rate\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"m\", \"Entity\": \"mart\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"first_order_late_band\"}, \"Name\": \"mart.first_order_late_band\", \"NativeReferenceName\": \"first_order_late_band\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"30 Day Repeat Rate\"}, \"Name\": \"mart.30 Day Repeat Rate\", \"NativeReferenceName\": \"30 Day Repeat Rate\"}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]",
+          "height": 288.0,
+          "width": 566.0,
+          "x": 354.0,
+          "y": 520.0,
+          "z": 6.0
+        },
+        {
+          "config": "{\"name\": \"e2dc6c48c56de466f6d1\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 988, \"y\": 520, \"z\": 7, \"width\": 550, \"height\": 288, \"tabOrder\": 7}}], \"singleVisual\": {\"visualType\": \"lineChart\", \"projections\": {\"Category\": [{\"queryRef\": \"mart.discount_band\"}], \"Y\": [{\"queryRef\": \"mart.30 Day Repeat Rate\"}], \"Series\": [{\"queryRef\": \"mart.acquisition_channel\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"m\", \"Entity\": \"mart\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"discount_band\"}, \"Name\": \"mart.discount_band\", \"NativeReferenceName\": \"discount_band\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"30 Day Repeat Rate\"}, \"Name\": \"mart.30 Day Repeat Rate\", \"NativeReferenceName\": \"30 Day Repeat Rate\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"m\"}}, \"Property\": \"acquisition_channel\"}, \"Name\": \"mart.acquisition_channel\", \"NativeReferenceName\": \"acquisition_channel\"}]}, \"drillFilterOtherVisuals\": true}}",
+          "filters": "[]",
+          "height": 288.0,
+          "width": 550.0,
+          "x": 988.0,
+          "y": 520.0,
+          "z": 7.0
+        }
+      ],
+      "config": "{\"visibility\": 0}",
+      "displayOption": 1,
+      "width": 1600.0,
+      "height": 1000.0
+    }
+  ],
+  "theme": "Retention_dark_glass18694144568540738.json"
+}

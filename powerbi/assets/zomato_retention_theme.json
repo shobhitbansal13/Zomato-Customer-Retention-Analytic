@@ -1,0 +1,419 @@
+{
+  "name": "Retention dark glass",
+  "dataColors": [
+    "#E23744",
+    "#57C7A3",
+    "#F2A65A",
+    "#6BA8E5",
+    "#B98BD9",
+    "#E8788F",
+    "#8FD8C4",
+    "#F6C88A"
+  ],
+  "background": "#0A0C11",
+  "foreground": "#FFFFFF",
+  "tableAccent": "#E23744",
+  "good": "#57C7A3",
+  "bad": "#E23744",
+  "textClasses": {
+    "title": {
+      "color": "#FFFFFF",
+      "fontSize": 13,
+      "fontFace": "Segoe UI Semibold"
+    },
+    "label": {
+      "color": "#FFFFFF",
+      "fontSize": 10,
+      "fontFace": "Segoe UI"
+    },
+    "callout": {
+      "color": "#FFFFFF",
+      "fontSize": 32,
+      "fontFace": "Segoe UI Light"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "show": false
+          }
+        ],
+        "border": [
+          {
+            "show": false
+          }
+        ],
+        "dropShadow": [
+          {
+            "show": false
+          }
+        ],
+        "visualHeader": [
+          {
+            "show": false
+          }
+        ],
+        "title": [
+          {
+            "show": false
+          }
+        ],
+        "labels": [
+          {
+            "color": {
+              "solid": {
+                "color": "#EEF1F6"
+              }
+            },
+            "fontSize": 10
+          }
+        ],
+        "categoryAxis": [
+          {
+            "labelColor": {
+              "solid": {
+                "color": "#B4BCCA"
+              }
+            },
+            "fontSize": 10,
+            "showAxisTitle": false,
+            "gridlineShow": false,
+            "concatenateLabels": false,
+            "maxMarginFactor": 25
+          }
+        ],
+        "valueAxis": [
+          {
+            "start": 0,
+            "labelColor": {
+              "solid": {
+                "color": "#B4BCCA"
+              }
+            },
+            "fontSize": 10,
+            "showAxisTitle": false,
+            "gridlineColor": {
+              "solid": {
+                "color": "#FFFFFF12"
+              }
+            },
+            "gridlineStyle": "dotted",
+            "gridlineThickness": 1
+          }
+        ],
+        "legend": [
+          {
+            "labelColor": {
+              "solid": {
+                "color": "#B4BCCA"
+              }
+            },
+            "fontSize": 10,
+            "showTitle": false,
+            "position": "TopCenter"
+          }
+        ],
+        "general": [
+          {
+            "responsive": false
+          }
+        ]
+      }
+    },
+    "card": {
+      "*": {
+        "labels": [
+          {
+            "color": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "fontSize": 30,
+            "fontFamily": "Segoe UI Semibold",
+            "labelDisplayUnits": 0
+          }
+        ],
+        "categoryLabels": [
+          {
+            "show": false
+          }
+        ],
+        "background": [
+          {
+            "show": false
+          }
+        ],
+        "border": [
+          {
+            "show": false
+          }
+        ],
+        "wordWrap": [
+          {
+            "show": false
+          }
+        ]
+      }
+    },
+    "cardVisual": {
+      "*": {
+        "callout": [
+          {
+            "fontColor": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "fontSize": 30
+          }
+        ],
+        "categoryLabels": [
+          {
+            "show": false
+          }
+        ]
+      }
+    },
+    "tableEx": {
+      "*": {
+        "grid": [
+          {
+            "gridVertical": false,
+            "gridHorizontalColor": {
+              "solid": {
+                "color": "#FFFFFF1A"
+              }
+            },
+            "outlineColor": {
+              "solid": {
+                "color": "#00000000"
+              }
+            }
+          }
+        ],
+        "columnHeaders": [
+          {
+            "fontColor": {
+              "solid": {
+                "color": "#AAB2C0"
+              }
+            },
+            "backColor": {
+              "solid": {
+                "color": "#00000000"
+              }
+            },
+            "fontSize": 9
+          }
+        ],
+        "values": [
+          {
+            "fontColor": {
+              "solid": {
+                "color": "#E6E9EF"
+              }
+            },
+            "backColor": {
+              "solid": {
+                "color": "#00000000"
+              }
+            },
+            "backColorSecondary": {
+              "solid": {
+                "color": "#00000000"
+              }
+            },
+            "fontSize": 9
+          }
+        ]
+      }
+    },
+    "slicer": {
+      "*": {
+        "items": [
+          {
+            "fontColor": {
+              "solid": {
+                "color": "#E6E9EF"
+              }
+            },
+            "background": {
+              "solid": {
+                "color": "#00000000"
+              }
+            },
+            "fontSize": 10
+          }
+        ],
+        "header": [
+          {
+            "fontColor": {
+              "solid": {
+                "color": "#AAB2C0"
+              }
+            },
+            "show": false
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "transparency": 0
+          }
+        ],
+        "outspace": [
+          {
+            "color": {
+              "solid": {
+                "color": "#0A0C11"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "barChart": {
+      "*": {
+        "labels": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#F2F4F8"
+              }
+            },
+            "fontSize": 10,
+            "labelPosition": "OutsideEnd"
+          }
+        ],
+        "legend": [
+          {
+            "show": true,
+            "position": "TopCenter",
+            "showTitle": false,
+            "labelColor": {
+              "solid": {
+                "color": "#B4BCCA"
+              }
+            },
+            "fontSize": 10
+          }
+        ],
+        "valueAxis": [
+          {
+            "start": 0,
+            "labelColor": {
+              "solid": {
+                "color": "#B4BCCA"
+              }
+            },
+            "fontSize": 10,
+            "showAxisTitle": false,
+            "gridlineColor": {
+              "solid": {
+                "color": "#FFFFFF12"
+              }
+            },
+            "gridlineStyle": "dotted",
+            "gridlineThickness": 1
+          }
+        ]
+      }
+    },
+    "columnChart": {
+      "*": {
+        "labels": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#F2F4F8"
+              }
+            },
+            "fontSize": 10,
+            "labelPosition": "OutsideEnd"
+          }
+        ],
+        "legend": [
+          {
+            "show": true,
+            "position": "TopCenter",
+            "showTitle": false,
+            "labelColor": {
+              "solid": {
+                "color": "#B4BCCA"
+              }
+            },
+            "fontSize": 10
+          }
+        ],
+        "valueAxis": [
+          {
+            "start": 0,
+            "labelColor": {
+              "solid": {
+                "color": "#B4BCCA"
+              }
+            },
+            "fontSize": 10,
+            "showAxisTitle": false,
+            "gridlineColor": {
+              "solid": {
+                "color": "#FFFFFF12"
+              }
+            },
+            "gridlineStyle": "dotted",
+            "gridlineThickness": 1
+          }
+        ]
+      }
+    },
+    "lineChart": {
+      "*": {
+        "legend": [
+          {
+            "show": true,
+            "position": "TopCenter",
+            "showTitle": false,
+            "labelColor": {
+              "solid": {
+                "color": "#B4BCCA"
+              }
+            },
+            "fontSize": 9
+          }
+        ],
+        "labels": [
+          {
+            "show": false
+          }
+        ],
+        "valueAxis": [
+          {
+            "start": 0,
+            "labelColor": {
+              "solid": {
+                "color": "#B4BCCA"
+              }
+            },
+            "fontSize": 10,
+            "showAxisTitle": false,
+            "gridlineColor": {
+              "solid": {
+                "color": "#FFFFFF12"
+              }
+            },
+            "gridlineStyle": "dotted",
+            "gridlineThickness": 1
+          }
+        ]
+      }
+    }
+  }
+}
